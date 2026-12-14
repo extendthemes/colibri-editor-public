@@ -184,7 +184,7 @@ const getLocalImages = async urls => {
       'partials/import_images',
       { urls: requestedImages },
       result => {
-        let mappedUrls = JSON.parse(result);
+        let mappedUrls = typeof result === 'string' ? JSON.parse(result) : result;
         _.each(mappedUrls, urlObj => {
           staticStore.colibriImages[urlObj['colibri-url']] = urlObj;
         });

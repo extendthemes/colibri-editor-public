@@ -42,13 +42,13 @@ let messages = {
       colors: {
         msg: 'Adding and deleting colors of the color scheme are available in Colibri PRO.',
       },
-      footerCopyright: 'Editing the copyright text is available in Colibri PRO.',
+      footerCopyright: 'More options are available in the separate Colibri PRO plugin.',
       footer: {
         msg:
           'Footer text and customization options are available in the PRO version',
       },
       copyright: {
-        msg: 'Editing the footer copyright text is available in Colibri PRO.',
+        msg: 'More options are available in the separate Colibri PRO plugin.',
       },
       more: {
         label: 'More options in Colibri PRO \u2192',

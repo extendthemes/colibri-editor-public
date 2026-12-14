@@ -13,7 +13,7 @@ const actions = {
       'partials/index',
       { type: ['header', 'footer', 'partial'] },
       result => {
-        let partials = JSON.parse(result);
+        let partials = typeof result === 'string' ? JSON.parse(result) : result;
         commit('LOAD_PARTIALS', partials);
       },
     );
