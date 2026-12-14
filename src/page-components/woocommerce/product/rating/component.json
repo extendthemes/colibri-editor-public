@@ -1,0 +1,12 @@
+{
+	"hop-wc-product-rating": {
+		"components": {
+			"HopWcProductRating": "./ProductRating.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": false
+	}
+}

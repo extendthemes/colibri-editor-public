@@ -1,0 +1,17 @@
+@mixin submenu-gap-filler() {
+  ul.open-reverse::after,
+  ul::before {
+    content: " ";
+    width: 5px;
+    top: 0;
+    height: 100%;
+    position: absolute;
+    display: block;
+  }
+  ul::before {
+    left: -5px;
+  }
+  ul.open-reverse::after {
+    left: 100%;
+  }
+}

@@ -1,0 +1,12 @@
+{
+	"hop-heading": {
+		"components": {
+			"HopHeading": "./Heading.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": []
+	}
+}

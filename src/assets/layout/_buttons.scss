@@ -1,0 +1,22 @@
+@import 'variables';
+
+
+
+.close-button-container.el-button {
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border-radius: 100%;
+  display: inline-flex;
+  span {
+    display: inline-flex;
+    transform: rotate(45deg);
+  }
+}
+.close-button-container:hover {
+    fill: $text-color-selected;
+}
+
+.full-width-button {
+    width: 100%;
+}

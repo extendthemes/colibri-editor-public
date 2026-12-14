@@ -1,0 +1,13 @@
+{
+	"hop-search-widget": {
+		"components": {
+			"HopSearchWidget": "./SearchWidget.vue"
+		},
+		"panels": {
+			"content": "./../ui/ContentPanel.vue",
+			"basicStyle": "./ui/BasicStyle.vue",
+			"style": "./../ui/StyleGeneral.vue"
+		},
+		"includeIn": []
+	}
+}

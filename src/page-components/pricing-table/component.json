@@ -1,0 +1,26 @@
+{
+	"hop-pricing-item": {
+		"components": {
+			"HopPricingItem": "./pricing-item/PricingItem"
+		},
+    "panels": {
+      "content": "./pricing-item/ui/Content.vue",
+      "basicStyle": "./pricing-item/ui/BasicStyle.vue"
+    },
+    "includeIn": [
+      "pro"
+    ]
+  },
+	"hop-pricing-table": {
+		"components": {
+			"HopPricingTable": "./PricingTable.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+      "basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": [
+			"pro"
+		]
+	}
+}

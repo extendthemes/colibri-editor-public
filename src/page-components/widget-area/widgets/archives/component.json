@@ -1,0 +1,13 @@
+{
+	"hop-archives-widget": {
+		"components": {
+			"HopArchivesWidget": "./ArchivestWidget.vue"
+		},
+		"panels": {
+			"content": "./../ui/ContentPanel.vue",
+			"basicStyle": "./../ui/BasicStyleList.vue",
+			"style": "./../ui/StyleGeneral.vue"
+		},
+		"includeIn": []
+	}
+}

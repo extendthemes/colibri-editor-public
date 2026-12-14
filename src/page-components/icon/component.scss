@@ -1,0 +1,12 @@
+@include block(icon) {
+  line-height: 0 !important;
+  a {
+    line-height: 1px;
+    display: block;
+  }
+
+  @include element(icon) {
+    display: inline-block;
+    box-sizing: content-box;
+  }
+}

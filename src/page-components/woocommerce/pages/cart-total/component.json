@@ -1,0 +1,11 @@
+{
+	"hop-wc-cart-total": {
+		"components": {
+			"HopWcCartTotal": "./CartTotal.vue"
+		},
+		"panels": {
+			"style": "./ui/Style.vue"
+		},
+		"includeIn": false
+	}
+}

@@ -1,0 +1,16 @@
+@import 'children/mobile-menu/component';
+
+@import 'data/scss/menu-effects';
+@import 'data/scss/has-offscreen';
+@import 'data/scss/base-menu';
+@import 'data/scss/accordion-menu';
+@import 'data/scss/dropdown-menu';
+@import 'data/scss/horizontal-menu';
+@import 'data/scss/vertical-menu';
+
+
+figure {
+  margin: 0;
+  padding: 0;
+  display: inline-block;
+}

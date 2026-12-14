@@ -1,0 +1,13 @@
+{
+	"hop-wc-cart-content-button": {
+		"components": {
+			"HopWcCartContentButton": "./CartContentButton.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"style": "./ui/Style.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": false
+	}
+}

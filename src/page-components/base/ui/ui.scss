@@ -1,0 +1,251 @@
+.h-component-menu {
+  display: inline-block;
+  cursor:pointer;
+  transition: all $ui-overlay-transition;
+  position: relative;
+}
+
+[data-ui-disabled] {
+  display: none !important;
+}
+
+@for $i from 1 through 4 {
+  .settings-menu-#{$i} .h-component-menu {
+    top: -$i*15px !important;
+    right: -$i*15px !important;
+  }
+
+  .h-ui-row-#{$i} .h-component-menu {
+    top: -$i*10px !important;
+  }
+
+  .top-settings-menu-#{$i} .h-component-menu {
+    top: -$i*10px !important;
+  }
+  .h-ui-col-#{$i} .h-component-menu {
+    left: -$i*10px !important;
+    top: -$i*10px !important;
+  }
+}
+
+.h-component-menu-options {
+  color: white;
+  .svg-fill {
+    fill: white;
+  }
+  display: flex;
+
+  > * {
+    overflow: hidden;
+    @include overlay-menu-border;
+    transition: all $ui-overlay-transition;
+    border-bottom-left-radius: $ui-overlay-radius;
+  }
+}
+
+.h-component-menu-option {
+  background-color: $hover-color;
+
+  cursor: pointer;
+  display: inline-flex;
+  padding: 7px 7px;
+
+  &:hover {
+    background-color: $hover-color;
+  }
+}
+
+.h-component-menu-option-move {
+}
+
+.pointer-event-none {
+  pointer-events: none;
+}
+
+.h-ui-disable-transitions,
+.h-ui-disable-transitions * {
+  transition-property: none !important;
+}
+
+.h-ui-dragging {
+  .h-component-inner-outline {
+    display: none;
+  }
+
+  .h-component-overlay {
+    display: none !important;
+  }
+
+  .h-ui-empty-state {
+    display: none;
+  }
+
+  .sortable-ghost {
+    pointer-events: none;
+    height: 0;
+    min-height: 0;
+    overflow: hidden;
+    border-top: $layout-color solid 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  .h-chosen-parent {
+    outline: $outline-width solid #0e1533;
+  }
+
+  .sortable-drag {
+    position: relative;
+    z-index: 9999999999;
+    height: 0;
+    overflow: hidden;
+    outline: $layout-color solid 2px;
+  }
+}
+
+.resize-handle {
+  pointer-events: all;
+  opacity: 0;
+  right: 0px;
+  top: 50%;
+  height: 50px;
+  border-radius: 8px;
+  position: absolute;
+  z-index: 99999;
+  width: 6px;
+  transform: translateY(-50%);
+  background-color: $resize-handle-color;
+  border: 1px rgba(255, 255, 255, 0.5) solid;
+
+  transition: $transition;
+
+  &.resize-handle--show {
+    transition: $transition;
+    opacity: 1;
+    pointer-events: all;
+  }
+}
+
+.h-component-inner-outline {
+  position: absolute !important;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+
+  line-height: 1;
+
+  pointer-events: none;
+  z-index: 999;
+  outline-offset: -2px;
+
+  opacity: 0;
+
+  transition: $transition;
+
+  @include hovered-shadow;
+  outline: $hovered-outline;
+
+  &.h-ui-layout {
+    outline: $layout-hovered-outline;
+  }
+
+  &.h-ui-section {
+    outline: $layout-hovered-outline;
+    outline-style: solid;
+  }
+
+  &.h-ui-selected {
+    outline: $hovered-outline;
+    outline-style: solid !important;
+    opacity: 1;
+
+    box-shadow: inset 0 0 0px 3px white;
+
+    &.h-ui-layout {
+      outline: $layout-hovered-outline !important;
+      outline-style: solid !important;
+    }
+  }
+
+  &.h-component-inner-outline-show {
+    transition: $transition;
+    opacity: 1;
+  }
+}
+
+.h-component-overlay {
+  position: absolute !important;
+  z-index: 999;
+  outline-offset: -2px;
+  pointer-events: none;
+  opacity: 0;
+  line-height: 1;
+
+  .h-component-menu {
+    transition: $transition;
+  }
+
+  transition: $transition;
+
+  &.h-ui-show-outline {
+    transition: $transition;
+    @include enable-overlay;
+  }
+
+
+  &.h-ui-selected {
+    display: none;
+    @include enable-overlay;
+  }
+
+  &.h-ui-drop-container {
+    outline: $outline-width solid #0e1533;
+  }
+}
+
+.h-ui-iframe-focused {
+  .h-component-overlay.h-ui-selected {
+    display: unset;
+  }
+}
+
+.h-ui-text-editing {
+  .h-component-overlay {
+    box-shadow: none;
+    outline-offset: 10px;
+    .h-component-menu {
+      display: none;
+    }
+  }
+}
+
+.h-ui-panel-opened {
+  .h-component-overlay.h-ui-selected {
+    display: none;
+  }
+
+  .h-component-overlay.h-ui-selected.h-ui-inside-panel {
+    display: block;
+  }
+}
+
+body:has(> .h-offcanvas-panel.h-ui-panel.open) #page-top.new-stacking-context {
+  z-index: auto;
+}
+
+.h-ui-row-spacer-wrapper {
+  transition: all 1s linear;
+}
+
+.h-ui-row-spacer {
+  transition: all 0.5s linear;
+}
+
+.h-row-container:first-of-type > .h-ui-row-spacer {
+  margin-top: 30px;
+}
+
+.h-section-grid-container > .h-row-container:first-of-type > .h-ui-row-spacer {
+  margin-top: unset;
+}

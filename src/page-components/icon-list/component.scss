@@ -1,0 +1,71 @@
+@mixin iconListMediaData($position) {
+  .ul-list-icon.#{$position}-on- {
+    &desktop {
+      @media (min-width: 1024px) {
+        @content;
+      }
+    }
+
+    &tablet {
+      @media (min-width: 768px) and (max-width: 1023px) {
+        @content;
+      }
+    }
+
+    &mobile {
+      @media (max-width: 767px) {
+        @content
+      }
+    }
+  }
+}
+
+.ul-list-icon{
+  list-style-type: none;
+  line-height: initial;
+  margin: 0;
+  display: inline-block;
+  max-width: 100%;
+  overflow: hidden;
+
+  .svg-icon {
+    vertical-align: middle;
+  }
+
+  a {
+    line-height: initial;
+    text-decoration: none;
+  }
+
+  .first-el-spacer,
+  .last-el-spacer {
+    padding-bottom: 0 !important;
+  }
+
+  .list-text {
+    text-align: left;
+    overflow: hidden;
+  }
+}
+
+
+@include iconListMediaData(horizontal) {
+  display: flex;
+  flex-wrap: wrap;
+
+
+  .first-el-spacer,
+  .last-el-spacer{
+      display: none;
+  }
+
+  .list-item{
+    display: inline-flex;
+    max-width: 100%;
+  }
+
+  .item-link{
+     display: block;
+    max-width: 100%;
+  }
+}

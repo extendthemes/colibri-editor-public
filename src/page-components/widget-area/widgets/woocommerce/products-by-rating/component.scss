@@ -1,0 +1,35 @@
+#colibri .widget_top_rated_products {
+
+  @media screen and(max-width: 767px) {
+    .product_list_widget li {
+      display: flex;
+      position: relative;
+      align-items: center;
+      width: 100%;
+      justify-content: space-between;
+      padding-right: 52px;
+      margin-bottom: 10px;
+
+      a {
+        max-width: 60%;
+        order: 2;
+        margin-left: 60px;
+        img {
+          position: absolute;
+          right: 0;
+          top: 50%;
+          transform: translateY(-50%);
+        }
+      }
+      .star-rating {
+        order: 1;
+        position: absolute;
+        left: 0;
+    }
+      .woocommerce-Price-amount {
+        order: 3;
+      }
+  }
+}
+
+}

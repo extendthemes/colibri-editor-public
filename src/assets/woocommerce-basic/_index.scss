@@ -1,0 +1,13 @@
+@import "./pages/index";
+@import "./products-list";
+
+
+.colibri-woo-main-content-archive .colibri-sidebar{
+  display: none;
+}
+#sub-accordion-section-woocommerce_store_notice {
+  input[type=checkbox] {
+    bottom: 0;
+  }
+}
+

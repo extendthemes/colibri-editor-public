@@ -1,0 +1,21 @@
+{
+	"hop-down-arrow-scroll-button": {
+		"components": {
+			"HopDownArrowScrollButton": "./DownArrowScrollButton.vue"
+		},
+		"panels": {
+			"content": "@/page-components/scroll-to/slots/button/ui/Content.vue",
+      "basicStyle": "@/page-components/button/ui/BasicStyle.vue"
+		},
+		"includeIn": [
+		]
+	},
+  "hop-down-arrow-scroll-button-group": {
+    "components": {
+      "HopDownArrowScrollButtonGroup": "./DownArrowScrollButtonGroup.vue"
+    },
+    "panels": {},
+    "includeIn": [
+    ]
+  }
+}

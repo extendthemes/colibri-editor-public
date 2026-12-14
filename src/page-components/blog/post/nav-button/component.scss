@@ -1,0 +1,17 @@
+.post-nav-button {
+  &.hide-title .post-title{
+    display: none;
+  }
+  a {
+    display: inline-flex;
+    span {
+      display: inline-block;
+    }
+  }
+  .post-title {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-left: 10px;
+  }
+}

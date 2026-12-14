@@ -1,0 +1,108 @@
+.add-elements-base-panel-position {
+  box-shadow: 0px 3px 5px -1px rgba(0, 0, 0, 0.2),
+  0px 6px 10px 0px rgba(0, 0, 0, 0.14), 0px 1px 18px 0px rgba(0, 0, 0, 0.12);
+  position: absolute;
+  right: -330px;
+  width: 330px;
+  z-index: 999999;
+  top: 0;
+  bottom: 0;
+  height: 100%;
+  border-left: 1px solid #dddddd;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.add-elements-base-panel-container {
+  display: flex;
+  flex-direction: column;
+  font-family: $sidebar-font-family;
+  background-color: #f5f7fa;
+  color: #4a4a4a;
+  height:100%;
+  &.add-components-panel-container .add-elements-content {
+    height: calc(100% - 70px);
+  }
+}
+
+.add-elements-header {
+  .add-elements-title-container {
+    text-align: center;
+    background-color: #ffffff;
+    color: white;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+    min-height: 40px;
+    padding-left: 20px;
+    padding-right: 18px;
+    position: relative;
+    z-index: 2;
+    .add-elements-title {
+      margin: 0;
+      text-align: left;
+      font-weight: 600;
+      font-size: 12px;
+      height: 12px;
+      font-style: normal;
+      font-stretch: normal;
+      line-height: normal;
+      letter-spacing: normal;
+      color: #000000;
+      text-transform: uppercase;
+    }
+
+    .add-element-close-container {
+      fill: #b9c8dd;
+      cursor: pointer;
+      &:hover {
+        fill: $theme-controls-primary-color;
+      }
+    }
+  }
+
+  .elements-list-search-container {
+    background-color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.06);
+    margin-bottom: 14px;
+    border-top: 1px solid #e4e7ed;
+    border-bottom: 1px solid #e4e7ed;
+    .elements-list-search {
+      background-color: white;
+    }
+    .el-input__inner {
+      height: 32px;
+      font-size: 12px;
+    }
+  }
+}
+
+.add-elements-content {
+  .add-elements-list-scroll-area {
+    height: 100%;
+    position: relative;
+  }
+
+  .add-elements-list-no-elements {
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    min-height: 200px;
+    width: 100%;
+    height: 100%;
+    font-weight: 600;
+    font-size: 16px;
+  }
+}
+
+.add-elements-footer {
+  padding-top: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+}

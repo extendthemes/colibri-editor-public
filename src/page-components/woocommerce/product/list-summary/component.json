@@ -1,0 +1,12 @@
+{
+	"hop-wc-result-count": {
+		"components": {
+			"HopWcResultCount": "./ArchiveResultCount.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": false
+	}
+}

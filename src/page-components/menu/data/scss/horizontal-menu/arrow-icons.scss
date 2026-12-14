@@ -1,0 +1,23 @@
+.h-menu-horizontal > div > .colibri-menu-container > .colibri-menu {
+  .fa-angle-right {
+    display: none;
+  }
+
+
+  > li > a {
+    > .fa-angle-down {
+      display: inline
+    }
+  }
+  > li.hover > a,
+  > li:hover > a {
+
+  }
+
+  ul {
+    .fa-angle-right {
+      display: inline;
+    }
+  }
+}
+

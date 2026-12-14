@@ -1,0 +1,11 @@
+{
+	"hop-swiper-arrow": {
+		"components": {
+			"HopSwiperArrow": "./SwiperArrow.vue"
+		},
+    "panels": {},
+		"includeIn": [
+      "pro"
+		]
+	}
+}

@@ -1,0 +1,48 @@
+.h-contact-form-shortcode {
+  textarea,
+  select,
+  input {
+    max-width: 100%;
+  }
+
+  textarea {
+    overflow: auto;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  button,
+  input:not([type="file"]):not([type="radio"]):not([type="checkbox"]):not([type="submit"]),
+  input[type=submit] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+  }
+
+
+  @import "scss/contact-form-7";
+  @import "scss/forminator";
+
+  [type=submit] {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    cursor: pointer;
+  }
+}
+.h-contact-form-shortcode--no-style {
+  text-align: left;
+}
+.h-contact-form__outer--forminator {
+  text-align: left;
+}
+.colibri-in-customizer--loaded {
+  .h-contact-form-shortcode  .wpcf7-response-output {
+    display: block !important;
+  }
+  .h-contact-form-shortcode .forminator-error-message {
+    display: block !important;
+  }
+}

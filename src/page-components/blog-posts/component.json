@@ -1,0 +1,13 @@
+{
+  "hop-blog-posts": {
+    "components": {
+      "HopBlogPosts": "./BlogPosts.vue"
+    },
+    "panels": {
+      "content": "./ui/Content.vue",
+      "basicStyle": "./ui/BasicStyle.vue",
+      "style": "@/components/sidebar/panels/AdvancedStylePanel"
+    },
+    "includeIn": []
+  }
+}

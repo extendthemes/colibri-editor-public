@@ -1,0 +1,42 @@
+@include block(content-swap) {
+  position: relative;
+
+  @include element(overflow) {
+    overflow: visible;
+  }
+  @include element(normal) {
+  }
+
+  > a {
+    text-decoration: none;
+  }
+  @include element(hover) {
+    z-index: 1;
+    position: absolute !important;
+  }
+}
+
+
+.content-swap {
+  overflow: visible;
+
+}
+
+.hide-animation {
+  animation-name: unset !important;
+}
+
+.pointer-events-none .h-content-swap__normal{
+  pointer-events: none;
+}
+
+.border-radius-inherit {
+  border-radius: inherit;
+}
+.h-content-swap-hover-container--with-link {
+  cursor: pointer;
+}
+
+@import 'data/scss/custom-effects/flip';
+@import './scripts/component';
+@import './scripts/animateContentSwap';

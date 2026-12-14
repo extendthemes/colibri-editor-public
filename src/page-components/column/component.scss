@@ -1,0 +1,68 @@
+@include block(column) {
+
+  min-width: 0;
+
+  &.masonry-item {
+    transition-duration: 0s;
+  }
+
+  @include element(content) {
+    & > * {
+      &:last-child {
+        margin-bottom: 0px;
+      }
+    }
+
+    .h-heading,
+    .h-text {
+      p,
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+
+  @include element(inner) {
+    position: relative;
+    max-width: 100%;
+  }
+
+  @include element(v-align) {
+    flex: 1 0 auto;
+    max-width: 100%;
+  }
+}
+
+@include block(y-container) {
+  .h-heading,
+  .h-text {
+    p,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6{
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+.#{$library-prefix}flex-basis {
+  flex: 1 0 auto;
+}
+.flex-basis-auto {
+  flex-basis: auto;
+}
+.flex-basis-100 {
+  flex-basis: 100%;
+}

@@ -1,0 +1,17 @@
+[
+  {"id":"hop-accordion","category":"Components","label":"Accordion","icon":"colibri-accordion","indexGroup":2,"index":31},
+  {"id":"hop-breadcrumb","category":"Components","label":"Breadcrumb","icon":"colibri-breadcrumb","indexGroup":3,"index":99},
+  {"id":"hop-text-carousel","category":"Components","label":"Carousel","icon":"colibri-carousel","indexGroup":2,"index":15},
+  {"id":"hop-counters","category":"Components","label":"Counter","icon":"colibri-counters","indexGroup":3,"index":25},
+  {"id":"hop-map","category":"Components","label":"Map","icon":"colibri-map","indexGroup":3,"index":7},
+  {"id":"hop-multiple-image","category":"Components","label":"Image Collage","icon":"colibri-multiple-images","indexGroup":2,"index":20},
+  {"id":"hop-newsletter","category":"Components","label":"Subscribe Form","icon":"colibri-subscribe","indexGroup":3,"index":29},
+  {"id":"hop-photo-gallery","category":"Components","label":"Image Gallery","icon":"colibri-grid-gallery","indexGroup":3,"index":29},
+  {"id":"hop-pricing-table","category":"Components","label":"Pricing Table","icon":"colibri-pricing-table","indexGroup":2,"index":17},
+  {"id":"hop-pricing","category":"Components","label":"Pricing","icon":"colibri-pricing","indexGroup":2,"index":16},
+  {"id":"hop-shortcode","category":"Components","label":"Shortcode","icon":"colibri-shortcode","indexGroup":3,"index":91},
+  {"id":"hop-slider","category":"Components","label":"Slider","icon":"colibri-slider","indexGroup":2,"index":15},
+  {"id":"hop-tabs","category":"Components","label":"Tabs","icon":"colibri-tabs","indexGroup":2,"index":12},
+  {"id":"hop-vertical-menu","category":"Components","label":"Vertical menu","icon":"colibri-vertical-menu","indexGroup":3,"index":3},
+  {"id":"hop-video","category":"Basic","label":"Video","icon":"colibri-video","indexGroup":1,"index":18}
+]

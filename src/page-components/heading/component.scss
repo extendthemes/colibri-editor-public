@@ -1,0 +1,160 @@
+[data-colibri-component="fancy-title"] {
+  display: inline-block;
+}
+
+.ah-headline.clip span, .ah-headline.loading-bar span, .ah-headline.slide span {
+  padding: 0 !important;
+}
+
+
+.ah-headline {
+  b, i, em {
+    text-decoration: inherit;
+    font-weight: inherit;
+    font-style: inherit;
+    font-size: inherit !important;
+  }
+}
+
+.animated-text-headline p {
+  display: none;
+}
+
+.fancy-title-headline .text-wrapper-fancy {
+  overflow: visible;
+  position: relative
+}
+
+.fancy-title-headline .text-animation-fancy {
+  z-index: 1;
+  position: relative;
+}
+
+.fancy-title-headline svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(100% + 20px);
+  height: calc(100% + 20px);
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  overflow: visible;
+  z-index: -1;
+}
+
+.fancy-title-headline .bring-to-front + svg{
+  z-index: 2;
+}
+.fancy-title-headline svg path {
+  stroke: red;
+  stroke-width: 9;
+  fill: none;
+  stroke-dasharray: 1500;
+  stroke-dashoffset: 1500;
+  -webkit-animation: fancy-headline-dash 10s infinite;
+  animation: fancy-headline-dash 10s infinite;
+}
+
+.fancy-title-headline svg path:nth-of-type(2) {
+  -webkit-animation-delay: 0.6s;
+  animation-delay: 0.6s;
+}
+
+@-webkit-keyframes fancy-headline-dash {
+  0% {
+    stroke-dashoffset: 1500;
+  }
+  15% {
+    stroke-dashoffset: 0;
+  }
+  85% {
+    opacity: 1;
+  }
+  90% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+  100% {
+    stroke-dashoffset: 1500;
+    opacity: 0;
+  }
+}
+
+@keyframes fancy-headline-dash {
+  0% {
+    stroke-dashoffset: 1500;
+  }
+  15% {
+    stroke-dashoffset: 0;
+  }
+  85% {
+    opacity: 1;
+  }
+  90% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+  100% {
+    stroke-dashoffset: 1500;
+    opacity: 0;
+  }
+}
+
+
+.ah-headline.rotate-2 .ah-words-wrapper{
+  perspective: unset !important;
+}
+
+@media all and (-ms-high-contrast: none), (-ms-high-contrast: active) {
+  .fancy-title-headline svg {
+    display: none;
+  }
+}
+
+.h-heading a{
+  text-decoration: none;
+}
+.h-heading .ql-editor > p {
+  display: none;
+}
+.quill-editor .ql-editor > *:last-child {
+  margin-bottom: 0;
+}
+
+.h-ui-heading .ql-editor > * {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.h-ui-heading .quill-editor .ql-editor p:last-child {
+  display: none;
+}
+
+.customizer-text-container a {
+  pointer-events: none;
+}
+.h-y-container .h-heading > * {
+  margin-bottom: 0;
+}
+.h-y-container .h-heading > * > * {
+  margin-bottom: 0;
+}
+
+.ah-headline:not(.rotate-1) .ah-words-wrapper b {
+  display: none;
+}
+
+.ah-headline:not(.rotate-1) .ah-words-wrapper b.is-visible {
+  display: inline-block;
+  position: relative;
+  top: 0;
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  animation: none;
+}
+
+.ah-headline:not(.rotate-1) .ah-words-wrapper::after {
+  display: none;
+}

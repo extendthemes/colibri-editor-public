@@ -1,0 +1,14 @@
+{
+  "hop-video": {
+    "components": {
+      "HopVideo": "./Video.vue"
+    },
+    "panels": {
+      "content": "./ui/Content.vue",
+      "basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": [
+			"pro"
+		]
+  }
+}

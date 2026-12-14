@@ -1,0 +1,21 @@
+.h-component-menu-options--col.h-component-menu-options {
+ .h-component-menu-option {
+   background-color: $layout-color;
+   &.selected {
+     background-color: $layout-color;
+   }
+ }
+
+  > * {
+    border-bottom-right-radius: $ui-overlay-radius;
+    border-bottom-left-radius: 0;
+  }
+}
+
+.h-ui-child-is-hovered {
+  .h-component-menu-options--col.h-component-menu-options {
+    > * {
+      border-radius: 50%;
+    }
+  }
+}

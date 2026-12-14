@@ -1,0 +1,13 @@
+{
+	"hop-logo": {
+		"components": {
+			"HopLogo": "./Logo.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"style": "./../../components/sidebar/panels/AdvancedStylePanel.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": []
+	}
+}

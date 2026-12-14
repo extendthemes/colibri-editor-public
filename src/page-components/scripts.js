@@ -1,0 +1,15 @@
+import './blog-posts/component.js';
+import './blog/component.js';
+import './button/component.js';
+import './common/component.js';
+import './content-swap/component.js';
+import './copyright/component.js';
+import './footer/component.js';
+import './heading/component.js';
+import './link/component.js';
+import './menu/component.js';
+import './navigation/component.js';
+import './scroll-to/component.js';
+import './search/component.js';
+import './section/component.js';
+import './widget-area/component.js';

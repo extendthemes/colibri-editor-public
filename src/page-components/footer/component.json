@@ -1,0 +1,12 @@
+{
+	"hop-footer": {
+		"components": {
+			"HopFooter": "./Footer.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": []
+	}
+}

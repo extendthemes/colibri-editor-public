@@ -1,0 +1,8 @@
+{
+	"hop-wc-product-sharing": {
+		"components": {
+			"HopWcProductSharing": "./ProductSharing.vue"
+		},
+		"includeIn": false
+	}
+}

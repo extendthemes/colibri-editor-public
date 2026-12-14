@@ -1,0 +1,40 @@
+@import './horizontal-menu/arrow-icons';
+@import './dropdown-menu/submenu-filler';
+
+.h-menu-horizontal > div > .colibri-menu-container > {
+  .colibri-menu {
+    flex-wrap: wrap;
+    flex-direction: row;
+
+    > li > a svg.svg-inline--fa {
+      left: 100%;
+    }
+
+    ul {
+      left: 100%;
+      position: absolute;
+      min-width: 200px;
+
+      @include submenu-gap-filler();
+
+      li:last-child {
+        border-bottom: none !important;
+      }
+    }
+
+    > li {
+
+      &:hover,
+      &.hover {
+        > ul {
+          top: 100% !important;
+        }
+      }
+
+      > ul {
+        left: 0;
+      }
+    }
+  }
+}
+

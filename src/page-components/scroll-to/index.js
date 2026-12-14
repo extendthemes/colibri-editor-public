@@ -1,0 +1,37 @@
+const DOWN_ARROW_ANIMATION_VALUES = {
+  NONE: '',
+  BOUNCE: 'move-down-bounce',
+};
+
+const DOWN_ARROW_ANIMATION_OPTIONS = [
+  { label: 'none', value: DOWN_ARROW_ANIMATION_VALUES.NONE },
+  { label: 'bounce', value: DOWN_ARROW_ANIMATION_VALUES.BOUNCE },
+];
+
+const DOWN_ARROW_ANIMATION = {
+  VALUES: DOWN_ARROW_ANIMATION_VALUES,
+  OPTIONS: DOWN_ARROW_ANIMATION_OPTIONS,
+};
+const SCROLL_TO_TYPES_VALUES = {
+  ICON: 'icon',
+  BUTTON: 'button',
+};
+const SCROLL_TO_TYPES_OPTIONS = [
+  { label: 'icon', value: SCROLL_TO_TYPES_VALUES.ICON },
+  { label: 'button', value: SCROLL_TO_TYPES_VALUES.BUTTON },
+];
+const SCROLL_TO_TYPES = {
+  VALUES: SCROLL_TO_TYPES_VALUES,
+  OPTIONS: SCROLL_TO_TYPES_OPTIONS,
+};
+const PROPS = {
+  ANIMATION: DOWN_ARROW_ANIMATION,
+  TYPE: SCROLL_TO_TYPES,
+};
+
+const PROPERTIES = {
+  PROPS,
+};
+
+export { PROPERTIES };
+export default PROPERTIES;

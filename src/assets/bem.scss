@@ -1,0 +1,7 @@
+@import "~bem-sass";
+@include configure-bem-sass ((
+        default-prefix: "h-",
+        block-levels: (),
+        element-sep: "__",
+        modifier-sep: "_"
+));

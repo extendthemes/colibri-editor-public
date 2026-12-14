@@ -1,0 +1,50 @@
+@import './wp7-reseter-mixins';
+
+
+
+.colibri-notice.notice {
+  background-color: white;
+}
+
+:where(.edit-in-customizer-colibri),
+:where(.colibri-admin-page),
+:where(.colibri-notice.notice) {
+
+  @include wp7-css-vars-resetter-css;
+
+  @include wp7-inputs-resetter-css;
+
+
+  .edit-in-customizer-colibri:not(.extra-1):not(.extra-2) {
+    font-size: 14px;
+    min-height: 46px;
+    line-height: 3.14285714;
+    padding: 0 36px;
+    font-weight: 400;
+
+    .dashicons:before {
+      line-height: 1;
+    }
+  }
+
+}
+
+
+
+.wp-core-ui {
+  :where(.edit-in-customizer-colibri),
+  :where(.colibri-admin-page),
+  :where(.colibri-notice.notice) {
+    @include wp7-buttons-resetter-css;
+  }
+}
+:where(.colibri-admin-page) {
+  a {
+    color: #2271b1;
+
+  }
+
+  a:active,a:hover {
+    color: #135e96
+  }
+}

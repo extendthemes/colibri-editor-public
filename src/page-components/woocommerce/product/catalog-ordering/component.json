@@ -1,0 +1,12 @@
+{
+	"hop-wc-catalog-ordering": {
+		"components": {
+			"HopWcCatalogOrdering": "./ArchiveCatalogOrdering.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": false
+	}
+}

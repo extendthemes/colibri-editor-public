@@ -1,0 +1,8 @@
+{
+	"hop-top-bar": {
+		"components": {
+			"HopTopBar": "./TopBar.vue"
+		},
+		"includeIn": []
+	}
+}

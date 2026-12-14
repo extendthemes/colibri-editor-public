@@ -1,0 +1,13 @@
+{
+  "hop-accordion-item": {
+    "components": {
+      "HopAccordionItem": "./AccordionItem.vue"
+    },
+    "panels": {
+      "content": "./ui/Content.vue"
+		},
+		"includeIn": [
+			"pro"
+		]
+  }
+}

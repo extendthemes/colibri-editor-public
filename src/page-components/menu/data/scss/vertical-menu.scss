@@ -1,0 +1,32 @@
+@import './dropdown-menu/submenu-filler';
+
+.h-menu-vertical > div > .colibri-menu-container >{
+  ul.colibri-menu {
+    flex-direction: column;
+    > li > a svg.svg-inline--fa {
+      right: 0;
+      position: absolute;
+    }
+
+    ul {
+      top: 0;
+      left: 100%;
+      position: absolute;
+      min-width: 200px;
+    }
+
+    ul::before {
+      content: " ";
+      right: 100%;
+      top: 0;
+      left: unset;
+      height: 100%;
+      position: absolute;
+      display: block;
+    }
+
+    li:last-child {
+      border-bottom-style: none !important;
+    }
+  }
+}

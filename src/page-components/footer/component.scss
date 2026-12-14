@@ -1,0 +1,20 @@
+.page-footer.h-footer-parallax {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: -1;
+}
+
+@mixin footerParallaxBackground {
+  background-color: white;
+  transition-duration: 0s !important;
+}
+
+.h-footer-parallax-content-class {
+  @include footerParallaxBackground();
+  box-shadow: 0 20px 20px -10px rgba(49,52,57,.3), 0 20px 30px rgba(0,0,0,.08);
+}
+.h-footer-parallax-header-class {
+  @include footerParallaxBackground();
+}

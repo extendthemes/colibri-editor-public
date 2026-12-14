@@ -1,0 +1,13 @@
+{
+	"hop-recent-comments-widget": {
+		"components": {
+			"HopRecentCommentsWidget": "./RecentCommentstWidget.vue"
+		},
+		"panels": {
+			"content": "./../ui/ContentPanel.vue",
+			"basicStyle": "./../ui/BasicStyleList.vue",
+			"style": "./../ui/StyleGeneral.vue"
+		},
+		"includeIn": []
+	}
+}

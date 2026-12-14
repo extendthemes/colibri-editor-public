@@ -1,0 +1,13 @@
+{
+	"hop-archive-pagination": {
+		"components": {
+			"HopArchivePagination": "./Component.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue",
+			"style": "./../../../../components/sidebar/panels/AdvancedStylePanel.vue"
+		},
+		"includeIn": []
+	}
+}

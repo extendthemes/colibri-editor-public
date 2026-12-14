@@ -1,0 +1,13 @@
+{
+	"hop-widget-woo-cart": {
+		"components": {
+			"HopWidgetWooCart": "./Cart.vue"
+		},
+		"panels": {
+			"content": "./../../ui/ContentPanel.vue",
+			"basicStyle": "./../../ui/BasicStyleGeneral.vue",
+			"style": "./../../ui/StyleGeneral.vue"
+		},
+		"includeIn": []
+	}
+}

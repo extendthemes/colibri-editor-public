@@ -1,0 +1,12 @@
+{
+	"hop-post-excerpt": {
+		"components": {
+			"HopPostExcerpt": "./Component.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": []
+	}
+}

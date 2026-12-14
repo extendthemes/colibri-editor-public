@@ -1,0 +1,45 @@
+img {
+  max-width: 100%;
+  vertical-align: middle;
+  display: inline-block;
+}
+.image-link{
+  display: contents;
+  text-decoration: none;
+}
+@include block(image) {
+  @include element(caption) {
+  }
+
+  @include element(frame-container-outer){
+    display: block;
+
+  }
+
+  @include element(frame-container) {
+    position: relative;
+    display: inline-block;
+    z-index: 1;
+    max-width: 100%;
+
+  }
+  @include element(overlay) {
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  @include element(frame) {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    pointer-events: none;
+    @include modifier(shadow) {
+        box-shadow: 0 2px 4px -1px rgba(0,0,0,.2), 0 4px 5px 0 rgba(0,0,0,.14), 0 1px 10px 0 rgba(0,0,0,.12);
+    }
+  }
+  z-index: 1;
+}

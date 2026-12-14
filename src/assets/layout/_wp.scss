@@ -1,0 +1,113 @@
+
+.wp-full-overlay {
+  z-index: 0 !important;
+}
+
+#accordion-section-themes {
+  display: none !important;
+}
+
+.selectionPanels {
+  input, select {
+    margin: 0;
+  }
+}
+
+input.el-select__input {
+  box-shadow: none !important;
+  border: none !important;
+  margin-left: 15px !important;
+  background-color: transparent !important;
+}
+
+#accordion-panel-page_content_panel {
+  > h3 {
+    display: none;
+  }
+
+  .accordion-section-title:after {
+    display: none;
+  }
+}
+
+#customize-outer-theme-controls .accordion-section-title, #customize-theme-controls .accordion-section-title {
+  color: #131313;
+}
+
+#customize-info, #customize-theme-controls .customize-pane-parent {
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+}
+
+#sub-accordion-panel-nav_menus .accordion-section-title {
+  width: auto;
+}
+
+.wp-colibri-panel-container{
+  margin-top: 15px;
+}
+
+#sub-accordion-section-custom_css .wp-colibri-add-elements{
+  display: none ;
+}
+
+#sub-accordion-panel-nav_menus {
+  .customize-screen-options-toggle {
+    right: 60px;
+  }
+  .customize-help-toggle {
+    right: 60px !important;
+  }
+}
+#sub-accordion-panel-widgets{
+  .customize-help-toggle {
+    right: 60px !important;
+  }
+}
+#customize-info .accordion-section-title{
+  .customize-help-toggle {
+    right: 60px !important;
+  }
+}
+
+#accordion-section-colibri_dummy_upgrade_to_pro {
+  display: block !important;
+}
+
+#sub-accordion-panel-widgets .accordion-section-title, #sub-accordion-panel-general_settings .accordion-section-title {
+  width: auto;
+}
+.customize-pane-child.accordion-section-content h3 {
+  position: relative;
+}
+
+.wp-colibri-add-elements {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  z-index: 999998;
+  padding: 12px;
+  margin-right: 15px;
+  transform: translateY(-50%);
+  border-radius: 100% !important;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+  @include colibri-add-elements-svg;
+  &.el-button:not(#extra-1):not(#extra-2) {
+    background-color: #008ec2;
+    border-color: #008ec2;
+    color: white;
+    fill: white;
+    &:hover {
+      background-color: #00a0d2;
+      border-color: #00a0d2;
+    }
+  }
+
+}
+
+
+#customize-controls .customize-info .panel-title {
+  margin-right: 49px;
+}

@@ -1,0 +1,8 @@
+{
+	"hop-wc-product-content": {
+		"components": {
+			"HopWcProductContent": "./ProductContent.vue"
+		},
+		"includeIn": false
+	}
+}

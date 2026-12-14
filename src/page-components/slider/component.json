@@ -1,0 +1,15 @@
+{
+	"hop-slider": {
+		"components": {
+			"HopSlider": "./Slider.vue"
+		},
+		"panels": {
+      "content": "@/page-components/swiper/ui/Content.vue",
+      "basicStyle": "@/page-components/swiper/ui/BasicStyle.vue",
+      "style": "@/components/sidebar/panels/AdvancedStylePanel.vue"
+		},
+    "includeIn": [
+      "pro"
+    ]
+	}
+}

@@ -1,0 +1,68 @@
+const DEFAULT_PARTIALS_BY_TYPE = {
+  header: ['header_post', 'header_front_page'],
+  footer: ['footer_post'],
+};
+
+const DEFAULT_PARTIALS_LABELS = {
+  header: {
+    header_post: 'Inner Page Header',
+    header_front_page: 'Front Page Header',
+  },
+  footer: {
+    footer_post: 'Footer',
+  },
+};
+
+const PARTIALS_PAGE_TYPES_VALUES = {
+  FRONT_PAGE: 'front_page',
+  INNER_PAGE: 'page',
+  POST_PAGE: 'post',
+  ARCHIVE_POST: 'archive_post',
+  PRODUCT: 'product',
+  ARCHIVE_PRODUCT: 'archive_product',
+};
+const PARTIALS_PAGE_TYPES_LABELS = {
+  [PARTIALS_PAGE_TYPES_VALUES.FRONT_PAGE]: 'Front Page',
+  [PARTIALS_PAGE_TYPES_VALUES.INNER_PAGE]: 'Inner Page',
+  [PARTIALS_PAGE_TYPES_VALUES.ARCHIVE_POST]: 'Archive Page',
+  [PARTIALS_PAGE_TYPES_VALUES.POST_PAGE]: 'Post Page',
+  [PARTIALS_PAGE_TYPES_VALUES.ARCHIVE_PRODUCT]: 'Woocommerce Shop Page',
+  [PARTIALS_PAGE_TYPES_VALUES.PRODUCT]: 'Woocommerce Product Page',
+};
+
+const PARTIALS_PAGE_TYPES_OPTIONS = [
+  {
+    value: PARTIALS_PAGE_TYPES_VALUES.FRONT_PAGE,
+    label: PARTIALS_PAGE_TYPES_LABELS[PARTIALS_PAGE_TYPES_VALUES.FRONT_PAGE],
+  },
+  {
+    value: PARTIALS_PAGE_TYPES_VALUES.INNER_PAGE,
+    label: PARTIALS_PAGE_TYPES_LABELS[PARTIALS_PAGE_TYPES_VALUES.INNER_PAGE],
+  },
+  {
+    value: PARTIALS_PAGE_TYPES_VALUES.ARCHIVE_POST,
+    label: PARTIALS_PAGE_TYPES_LABELS[PARTIALS_PAGE_TYPES_VALUES.ARCHIVE_POST],
+  },
+  {
+    value: PARTIALS_PAGE_TYPES_VALUES.POST_PAGE,
+    label: PARTIALS_PAGE_TYPES_LABELS[PARTIALS_PAGE_TYPES_VALUES.POST_PAGE],
+  },
+  {
+    value: PARTIALS_PAGE_TYPES_VALUES.ARCHIVE_PRODUCT,
+    label:
+      PARTIALS_PAGE_TYPES_LABELS[PARTIALS_PAGE_TYPES_VALUES.ARCHIVE_PRODUCT],
+    isWoocommerce: true,
+  },
+  {
+    value: PARTIALS_PAGE_TYPES_VALUES.PRODUCT,
+    label: PARTIALS_PAGE_TYPES_LABELS[PARTIALS_PAGE_TYPES_VALUES.PRODUCT],
+    isWoocommerce: true,
+  },
+];
+export {
+  DEFAULT_PARTIALS_BY_TYPE,
+  DEFAULT_PARTIALS_LABELS,
+  PARTIALS_PAGE_TYPES_VALUES,
+  PARTIALS_PAGE_TYPES_OPTIONS,
+  PARTIALS_PAGE_TYPES_LABELS,
+};

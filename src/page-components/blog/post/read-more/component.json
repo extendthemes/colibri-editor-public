@@ -1,0 +1,24 @@
+{
+	"hop-post-read-more": {
+		"components": {
+			"HopPostReadMore": "./ReadMoreButton.vue"
+		},
+		"panels": {
+			"content": "./ui/Content",
+			"basicStyle": "@/page-components/button/ui/BasicStyle",
+			"style": "@/components/sidebar/panels/AdvancedStylePanel"
+		},
+		"includeIn": []
+	},
+	"hop-post-read-more-group": {
+		"components": {
+			"HopPostReadMoreGroup": "./ReadMoreButtonGroup.vue"
+		},
+		"panels": {
+			"content": "@/page-components/button/ui/GroupContent",
+			"basicStyle": "@/page-components/button/ui/BasicStyle",
+			"style": "@/components/sidebar/panels/AdvancedStylePanel"
+		},
+		"includeIn": []
+	}
+}

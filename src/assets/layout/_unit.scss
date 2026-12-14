@@ -1,0 +1,19 @@
+@import 'variables';
+
+
+.sidebar-unit {
+    color: $text-color;
+    text-transform: uppercase;
+    font-size: 11px;
+    cursor: pointer;
+    margin-left: 5px;
+  &.is-selected {
+    font-weight: 900;
+    text-decoration: underline;
+    color: $theme-controls-primary-color
+  }
+
+  &:hover {
+    color: $theme-controls-primary-color
+  }
+}

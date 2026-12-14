@@ -1,0 +1,13 @@
+{
+	"hop-html": {
+		"components": {
+			"HopHtml": "./Html.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue"
+		},
+		"includeIn": [
+			"pro"
+		]
+	}
+}

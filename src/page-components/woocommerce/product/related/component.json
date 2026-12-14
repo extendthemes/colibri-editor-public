@@ -1,0 +1,11 @@
+{
+	"hop-wc-product-related": {
+		"components": {
+			"HopWcProductRelated": "./ProductsRelated.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue"
+		},
+		"includeIn": false
+	}
+}

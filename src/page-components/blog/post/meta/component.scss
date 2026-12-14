@@ -1,0 +1,24 @@
+.h-blog-meta {
+  &.empty-preview {
+    margin-bottom: 0px !important;
+  }
+  &.empty-customizer {
+    min-height: 20px;
+  }
+  .metadata-item {
+    display: inline-block;
+    .h-svg-icon {
+      line-height: inherit;
+      vertical-align: middle;
+    }
+    svg {
+      box-sizing: content-box;
+      fill: currentColor;
+      width: 1em;
+      height: 1em;
+    }
+    .meta-separator {
+      display: inline-block;
+    }
+  }
+}

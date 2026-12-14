@@ -1,0 +1,27 @@
+.widget_search {
+
+  input,
+  button{
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+  }
+
+  .search-submit {
+    height: 100%;
+    cursor: pointer;
+  }
+
+
+
+  input.text-button.search-submit{
+    display: none;
+  }
+
+  button.icon-button.search-submit svg {
+    width: 1em;
+    height: 1em;
+    fill: currentColor;
+    display: block;
+  }
+}

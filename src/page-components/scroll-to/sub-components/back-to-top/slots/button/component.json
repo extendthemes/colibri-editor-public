@@ -1,0 +1,23 @@
+{
+	"hop-back-to-top-button": {
+		"components": {
+			"HopBackToTopButton": "./BackToTopButton.vue"
+		},
+		"panels": {
+      "content": "@/page-components/scroll-to/sub-components/back-to-top/slots/button/ui/Content.vue",
+      "basicStyle": "@/page-components/button/ui/BasicStyle.vue"
+		},
+		"includeIn": [
+			"internal"
+		]
+	},
+  "hop-back-to-top-button-group": {
+    "components": {
+      "HopBackToTopButtonGroup": "./BackToTopButtonGroup.vue"
+    },
+    "panels": {},
+    "includeIn": [
+      "internal"
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+@at-root {
+    @-ms-viewport { width: device-width; } // stylelint-disable-line at-rule-no-vendor-prefix
+}
+
+//html {
+//    box-sizing: border-box;
+//    -ms-overflow-style: scrollbar;
+//}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+@import "functions";
+@import "variables";
+
+@import "mixins/breakpoints";
+@import "mixins/grid-framework";
+@import "mixins/grid";
+
+@import "grid";
+@import "utilities/display";
+@import "utilities/flex";
+
+/*Extra for text align*/
+@import "utilities/text-align";
+
+//@import "reset";
+
+
+img,
+video,
+audio {
+  max-width: 100%;
+}
+
+img,
+video {
+  height: auto;
+}
+
+svg {
+  max-height: 100%;
+}
+
+iframe {
+  border: none;
+  max-width: 100%;
+}
+
+::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  vertical-align: middle;
+  position: relative;
+  bottom: 0.15rem;
+  font-size: 115%;
+  margin-right: 3px;
+}
+
+input[type="search"] {
+  -webkit-appearance: textfield;
+}
+
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+
+body {
+  text-align: center;
+  overflow-x: hidden;
+}
+
+@include media-breakpoint-up(md) {
+  body {
+    text-align: left;
+  }
+}

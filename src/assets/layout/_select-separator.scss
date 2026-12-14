@@ -1,0 +1,22 @@
+@import 'variables';
+
+.select-separator-dropdown {
+    .el-select-dropdown__item {
+        height: 50px;
+        line-height: 50px;
+    }
+    .select-separator-svg-container {
+        fill: #D9D9D9;
+        height: 100%;
+        border-left: none;
+        border-right: none;
+        width: 245px;
+    }
+  .selected {
+    .select-separator-svg-container {
+      fill: $theme-controls-primary-color;
+    }
+  }
+  .popper__arrow {
+  }
+}

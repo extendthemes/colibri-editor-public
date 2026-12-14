@@ -1,0 +1,34 @@
+.colibri-video-background:before {
+  content: " ";
+  position: absolute;
+  top: 0px;
+  bottom: 0px;
+  left: 0px;
+  right: 0px;
+  z-index: 1;
+  background: transparent;
+  width:100%;
+  height:100%
+}
+
+.colibri-video-background-item {
+  min-width: 100%;
+  max-width:unset;
+  min-height: 100%;
+  width:auto;
+  position: relative;
+  z-index: 0;
+}
+
+
+iframe.colibri-video-background-item {
+  max-width: unset;
+  max-height: unset;
+  min-height: unset;
+  min-width: unset;
+  visibility: hidden;
+}
+
+iframe.colibri-video-background-item.ready {
+  visibility: visible;
+}

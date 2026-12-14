@@ -1,0 +1,95 @@
+@import 'variables';
+
+.sides-control {
+    .side-element {
+        border: 1px solid $border-color;
+        border-radius: 0px;
+        height: $control-height;
+        min-height: $control-height;
+        width: 100%;
+    }
+
+    .side-element:hover,
+    .side-element:active,
+    .side-element:focus {
+        border-color: $border-color-hover;
+    }
+
+    .side-element-first-child {
+        border-top-left-radius: 3px;
+        border-bottom-left-radius: 3px;
+    }
+
+    .side-element-last-child {
+        border-top-right-radius: 3px;
+        border-bottom-right-radius: 3px;
+    }
+
+    .side-link-button {
+        width: 32px;
+
+    }
+
+    .side-reset-button {
+        width: 34px;
+    }
+
+    .side-control label {
+        position: relative;
+        margin-top: 5px;
+        font-size: 10px;
+        color: $side-label-text-color;
+        display: inline-flex;
+        align-items: center;
+      .sides-control__label-info {
+        margin-left: 3px;
+      }
+    }
+
+    .side-control-button {
+        padding-top: 0px;
+        padding-bottom: 0px;
+        cursor: pointer;
+        color: $side-control-button-text-color;
+        fill: $side-control-button-text-color;
+    }
+    .side-control-button > span {
+        display: inline-flex;
+    }
+    .side-control-button.is-selected {
+        background-color: $background-color-selected;
+        border-color: $border-color-selected;
+        color: $text-color-selected;
+        fill: $text-color-selected;
+        z-index: 1;
+    }
+
+    .side-control-button:focus {
+        background-color: $background-color;
+        border-color: $border-color-focus;
+    }
+
+    .side-control-button.is-selected:focus {
+        background-color: $background-color-selected;
+    }
+
+    .side-control-button:active {
+        box-shadow: $theme-controls-box-shadow-active;
+    }
+
+    .side-control-button.is-selected:active {
+        background-color: $background-color-selected;
+    }
+
+    .side-control-button:hover {
+        background-color: $background-color-hover;
+        color: $text-color-hover;
+        fill: $text-color-hover;
+        border-color: $border-color-hover;
+    }
+
+    .side-control-button.is-selected:hover {
+        background-color: $background-color-hover;
+    }
+
+}

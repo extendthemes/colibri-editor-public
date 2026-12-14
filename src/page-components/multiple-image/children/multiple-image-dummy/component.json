@@ -1,0 +1,10 @@
+{
+  "hop-multiple-image-dummy": {
+    "components": {
+      "HopMultipleImageDummy": "./MultipleImageDummy.vue"
+    },
+    "includeIn": [
+      "pro"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+	"hop-swiper-arrow-icon": {
+		"components": {
+			"HopSwiperArrowIcon": "./SwiperArrowIcon.vue"
+		},
+		"panels": {
+			"content": "@/page-components/swiper/slots/arrow/swiper-arrow/slots/icon/ui/Content.vue",
+      "basicStyle": "@/page-components/icon/ui/BasicStyle.vue"
+		},
+		"includeIn": [
+ "pro"
+		]
+	}
+}

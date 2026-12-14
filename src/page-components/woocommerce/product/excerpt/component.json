@@ -1,0 +1,12 @@
+{
+	"hop-wc-product-excerpt": {
+		"components": {
+			"HopWcProductExcerpt": "./ProductExcerpt.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": false
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"hop-wc-archive-loop": {
+		"components": {
+			"HopWcArchiveLoop": "./Component.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "@/page-components/woocommerce/product/showcase/ui/BasicStyle",
+			"style": "@/page-components/woocommerce/product/showcase/ui/Style"
+		},
+		"includeIn": false
+	}
+}

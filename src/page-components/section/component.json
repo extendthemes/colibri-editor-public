@@ -1,0 +1,12 @@
+{
+	"hop-section": {
+		"components": {
+			"HopSection": "./Section.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": []
+	}
+}

@@ -1,0 +1,51 @@
+.colibri_blog_post {
+
+  a {
+    text-decoration: none;
+  }
+
+  .colibri_post_thumb a,
+  .colibri_post_thumb a img {
+    display: block;
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  .colibri_category_button {
+    display: inline-block;
+    line-height: 1;
+    cursor: pointer;
+    background: #fff;
+    border: 1px solid #dcdfe6;
+    color: #606266;
+    -webkit-appearance: none;
+    text-align: center;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    outline: 0;
+    margin: 0;
+    -webkit-transition: .1s;
+    transition: .1s;
+    padding: 8px 10px;
+    font-size: 14px;
+    border-radius: 4px;
+    margin-right: 5px;
+    white-space: normal;
+    word-wrap: break-word;
+  }
+
+  .colibri_post_title h1, h2, h3, h4, h5, h6 {
+    word-break: break-all;
+  }
+
+  .colibri_post_category, .colibri_post_excerpt, .colibri_post_read_more, .colibri_post_metadata {
+    word-break: break-all;
+  }
+
+  .colibri_post_thumb .colibri_post_placeholder_image div {
+    width: 100%;
+    padding-top: 56.25%;
+    position: relative;
+  }
+}
+

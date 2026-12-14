@@ -1,0 +1,28 @@
+@import './theme.scss';
+@import "svg-icon";
+@media (max-width: 767px) {
+  .overflow-hidden-xs {
+    overflow: hidden;
+  }
+}
+.#{$library-prefix}disable-pointer-events {
+  pointer-events: none;
+}
+body > #colibri-drag-image-backup {
+  display: none;
+}
+
+.colibri-shortcode-preview-wrapper {
+  padding: 20px;
+  background: #f3f6f8;
+  flex-direction: column;
+  border: 1px solid #dddddd;
+  min-height: 200px
+}
+
+.colibri-shortcode-preview-label {
+  color: #949494;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+

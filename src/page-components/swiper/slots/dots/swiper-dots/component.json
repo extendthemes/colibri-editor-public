@@ -1,0 +1,14 @@
+{
+	"hop-swiper-dots": {
+		"components": {
+			"HopSwiperDots": "./SwiperDots.vue"
+		},
+    "panels": {
+      "content": "@/page-components/swiper/slots/dots/swiper-dots/ui/Content.vue",
+      "basicStyle": "@/page-components/swiper/slots/dots/swiper-dots/ui/BasicStyle.vue"
+    },
+		"includeIn": [
+     	 "pro"
+		]
+	}
+}

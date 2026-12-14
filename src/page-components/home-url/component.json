@@ -1,0 +1,24 @@
+{
+	"hop-home-button": {
+		"components": {
+			"HopHomeButton": "./HomeButton.vue"
+		},
+		"panels": {
+			"content": "./ui/Content",
+			"basicStyle": "@/page-components/button/ui/BasicStyle.vue",
+			"style": "@/components/sidebar/panels/AdvancedStylePanel.vue"
+		},
+		"includeIn": []
+	},
+	"hop-home-button-group": {
+		"components": {
+			"HopHomeButtonGroup": "./HomeButtonGroup.vue"
+		},
+		"panels": {
+			"content": "@/page-components/button/ui/GroupContent.vue",
+			"basicStyle": "@/page-components/button/ui/BasicStyle.vue",
+			"style": "@/components/sidebar/panels/AdvancedStylePanel.vue"
+		},
+		"includeIn": []
+	}
+}

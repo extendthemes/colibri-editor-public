@@ -1,0 +1,15 @@
+@import 'variables';
+
+.sidebar-link-button {
+    color: $theme-controls-primary-color;
+    font-size: 11px;
+    font-weight: 900;
+    cursor: pointer;
+    text-decoration: underline;
+    text-transform: uppercase;
+    line-height: normal;
+    font-family: $sidebar-font-family;
+  &:hover {
+    color: $theme-controls-primary-color-hover;
+  }
+}

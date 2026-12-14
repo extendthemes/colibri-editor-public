@@ -1,0 +1,63 @@
+@import 'variables';
+
+
+.color-picker-preview-container-colors {
+    border-color: $border-color;
+}
+
+.color-picker-preview-container-colors:focus,
+.color-picker-preview-container-colors:active {
+    border-color: $border-color-selected;
+}
+
+.color-picker-popover-container {
+    display: flex;
+    padding: 10px;
+    width: 300px;
+    font-family: $sidebar-font-family;
+    overflow: visible !important;
+    &.empty-color-picker {
+      visibility: hidden;
+    }
+    .vc-sketch-presets {
+        display: none
+    }
+    .vc-sketch {
+        width: 280px;
+        box-sizing: border-box;
+    }
+}
+
+.color-picker-theme-colors-inner {
+    margin-left: -0.5px;
+    margin-right: -0.5px;
+}
+.preview-color-box-container {
+    width: 16.66%;
+    padding-left: 0.5px;
+    padding-right: 0.5px;
+}
+
+.preview-color-variants-popover-container {
+    padding: 10px;
+}
+
+.color-picker .vc-sketch-color-wrap {
+  display: none;
+}
+
+.color-picker .vc-sketch-hue-wrap,
+.color-picker .vc-sketch-alpha-wrap {
+  height: 14px;
+}
+
+.color-picker .vc-alpha-picker,
+.color-picker .vc-hue-picker {
+  height: calc(100% - 2px);
+  width: 5px;
+}
+
+.color-picker .vc-alpha-pointer,
+.color-picker .vc-hue-pointer {
+  height: 100%;
+}

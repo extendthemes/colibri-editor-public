@@ -1,0 +1,110 @@
+@import 'variables';
+
+.toolbar-title-container {
+  width: 100%;
+  color: white;
+  fill: white;
+  border-bottom: 1px solid #ddd;
+
+  .col-title {
+    max-width: calc(100% - 2 * 48px);
+  }
+
+  .toolbar-title-text {
+    font-size: 20px;
+    font-weight: 200;
+    line-height: 26px;
+    text-overflow: ellipsis;
+    padding: 0 10px 10px 10px;
+    display: block;
+    color: #131313
+  }
+
+  .toolbar-title-text-default {
+    font-size: 13px;
+    line-height: 24px;
+    padding: 10px 10px 0 10px;
+    font-weight: 500;
+    display: block;
+    color: #131313
+  }
+
+  .toolbar-title-icon {
+    width: 48px;
+  }
+
+  .toolbar-title-icon{
+    svg {
+      width: 20px !important;
+    }
+    &.toolbar-title-add {
+      fill:  $theme-controls-text-color-with-primary-color-bg;
+    }
+    &.toolbar-title-back {
+      fill: black;
+      &:hover {
+        fill:  $theme-controls-primary-color;
+      }
+    }
+  }
+
+  .toolbar-title-back svg {
+    height: 20px !important;
+  }
+
+
+  .toolbar-title-back {
+    width: 48px;
+    cursor: pointer;
+    border-right: #ddd 1px solid;
+    border-left: white 4px solid;
+    padding-left: 10px;
+    padding-right: 13px;
+  }
+
+  .toolbar-title-back:hover {
+    border-left: $theme-controls-primary-color 4px solid;
+  }
+
+}
+
+.customize-info {
+  .accordion-section-title {
+    width: 100%;
+    color: #131313 !important;
+  }
+
+  .customize-panel-back + .accordion-section-title {
+    margin-left: 48px;
+    border-left: none;
+    width: calc(100% - 48px);
+  }
+
+  .customize-panel-back {
+    border-left: white 4px solid;
+    background: white !important;
+  }
+
+  .customize-panel-back:hover {
+    border-left: $theme-controls-primary-color 4px solid;
+    background: white !important;
+  }
+
+  .preview-notice {
+    font-weight: 500;
+  }
+}
+
+.wp-full-overlay-footer {
+  background-color: white !important;
+
+  .devices {
+    margin-left: 4px;
+    background-color: white !important;
+    box-shadow: none;
+  }
+}
+
+.customize-section-title .customize-section-back {
+  background-color: rgb(255, 255, 255) !important;
+}

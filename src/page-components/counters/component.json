@@ -1,0 +1,15 @@
+{
+  "hop-counters": {
+    "components": {
+      "HopCounters": "./Counters.vue"
+    },
+    "panels": {
+      "content": "./ui/Content.vue",
+      "basicStyle": "./ui/BasicStyle.vue",
+      "style": "./ui/Style.vue"
+		},
+		"includeIn": [
+			"pro"
+		]
+  }
+}

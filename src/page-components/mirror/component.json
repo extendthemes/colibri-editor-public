@@ -1,0 +1,8 @@
+{
+	"hop-mirror": {
+		"components": {
+			"HopMirror": "./HopMirror.vue"
+		},
+		"includeIn": []
+	}
+}

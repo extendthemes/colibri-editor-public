@@ -1,0 +1,41 @@
+@import 'variables';
+
+html:not([dir=rtl]) .noUi-horizontal .noUi-handle {
+  right: -7px;
+}
+
+.sidebar-popover-container,
+.sidebar-container {
+.veeno{
+  height: 4px;
+  border: none;
+  background-color: $theme-controls-border-color;
+  padding-right: 0 !important;
+  margin-right: 10px;
+
+  .noUi-connect {
+    background-color: $theme-controls-primary-color;
+  }
+  .noUi-handle {
+    top: -5px;
+    box-shadow: none;
+    border: 2px solid $theme-controls-primary-color;
+    width: 14px;
+    height: 14px;
+    border-radius: 100%;
+    .noUi-tooltip {
+      display: none;
+    }
+
+    &:after, &:before{
+      display: none;
+    }
+
+    &:hover{
+      .noUi-tooltip {
+        display: block;
+      }
+    }
+  }
+}
+}

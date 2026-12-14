@@ -1,0 +1,12 @@
+{
+	"hop-post-content": {
+		"components": {
+			"HopPostContent": "./Component.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": []
+	}
+}

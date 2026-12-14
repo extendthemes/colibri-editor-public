@@ -1,0 +1,14 @@
+.#{$library-prefix}row {
+  flex-basis: 100%;
+  position: relative;
+}
+
+.dummy-column {
+  flex-basis: 0;
+  -webkit-box-flex: 1;
+  -ms-flex-positive: 1;
+  height: 10px;
+  flex-grow: 1;
+  max-width: 100%;
+  min-width: 50px;
+}

@@ -1,0 +1,26 @@
+@include block(logo) {
+  @include element(image) {
+    display: inline-block;
+    width: auto;
+    
+    .h-navigation_sticky & {
+      display: none;
+    }
+
+  }
+
+  @include element(alt-image) {
+    display: none;
+    width: auto;
+
+    .h-navigation_sticky & {
+      display: inline-block;
+    }
+  }
+
+  @include element(text) {
+    @include modifier(v) {
+      display: block;
+    }
+  }
+}

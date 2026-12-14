@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+}
+
+div:before, ul:before, article:before, aside:before, details:before, figcaption:before, figure:before,
+footer:before, header:before, hgroup:before, menu:before, nav:before, section:before, div:after, ul:after, article:after, aside:after, details:after, figcaption:after, figure:after,
+footer:after, header:after, hgroup:after, menu:after, nav:after, section:after {
+  content: "";
+  display: table;
+  width: 0;
+
+  /** Fix for safari. On safari the after and before without this code added 1px*/
+  order: 1;
+  flex-basis: 0;
+}
+
+div:after, ul:after, article:after, aside:after, details:after, figcaption:after, figure:after,
+footer:after, header:after, hgroup:after, menu:after, nav:after, section:after {
+  clear: both;
+}
+
+img,
+video,
+audio {
+  max-width: 100%;
+}
+
+img,
+video {
+  height: auto;
+}
+
+svg {
+  max-height: 100%;
+}
+
+iframe {
+  border: none;
+  max-width: 100%;
+}
+
+::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+}
+
+// mobile/tablet ios adds border radius of 5px with this selector START
+textarea, input[type="range"], input {
+  border-radius: 0;
+}
+
+input:matches([type="password"],[type="search;"]) {
+  border-radius: 0;
+}
+// END
+
+input[type="radio"],
+input[type="checkbox"] {
+  vertical-align: middle;
+  position: relative;
+  bottom: 0.15rem;
+  font-size: 115%;
+  margin-right: 3px;
+}
+
+input[type="search"] {
+  -webkit-appearance: textfield;
+}
+
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+
+body {
+  text-align: center;
+  overflow-x: hidden;
+}
+
+html{
+  overflow-x: hidden;
+}
+
+/*  Fancybox adds a margin right to the body to compensate for removing the scrollbar from the body. But we have the
+ * scrollbar on the html so it only adds a margin-right that moves all the content.
+ * https://github.com/fancyapps/fancybox/issues/1731
+ */
+body.compensate-for-scrollbar {
+  margin-right: 0;
+}
+/* blog page sidebar falls on new line if pre has a long line */
+pre {
+  white-space: pre-wrap;
+}
+@include media-breakpoint-up(md) {
+  body {
+    text-align: left;
+  }
+}

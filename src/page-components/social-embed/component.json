@@ -1,0 +1,11 @@
+{
+	"hop-social-embed": {
+		"components": {
+			"HopSocialEmbed": "./SocialEmbed.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue"
+		},
+		"includeIn": false
+	}
+}

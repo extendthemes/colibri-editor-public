@@ -1,0 +1,80 @@
+@import 'variables';
+
+
+.sidebar-popover-container,
+.sidebar-layout-control,
+.sidebar-layout-container {
+  &,
+  * {
+    box-sizing: border-box;
+  }
+
+  font-family: $sidebar-font-family !important;
+
+  p {
+    padding: 0px;
+    margin: 0px;
+  }
+}
+.sidebar-popover-container,
+.sidebar-layout-container {
+  label {
+    color: $label-text-color;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: default;
+    vertical-align: baseline;
+  }
+}
+.sidebar-layout-container {
+  padding-left: 20px;
+  padding-right: 20px;
+
+  &.sidebar-no-horizontal-padding {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  $spacing: (
+          none: 0,
+          small: 5px,
+          medium: 10px,
+          large: 15px,
+          extraLarge: 20px,
+  );
+
+  @mixin create-sidebar-control-spacing() {
+    @each $spacing-name, $spacing-value in $spacing {
+      .h-sidebar-layout-control-spacing-#{$spacing-name} {
+        margin-left: $spacing-value;
+      }
+    }
+  }
+
+  @include create-sidebar-control-spacing();
+
+  .el-collapse-item__content {
+    &,
+    .sidebar-layout-block {
+      > .sidebar-layout-control:last-child > .sidebar-layout-control__content {
+
+        > .sidebar-layout-control__label-row:last-child,
+        > .sidebar-layout-control__control-row:last-child {
+          margin-bottom: 0 !important;
+        }
+      }
+
+      > .sidebar-layout-control.sidebar-layout-control--with-separator:last-child > .sidebar-layout-control__content {
+
+        .sidebar-layout-control__separator-row {
+          display: none;
+        }
+
+        .h-row:nth-last-child(2) {
+          margin-bottom: 0 !important;
+        }
+      }
+    }
+  }
+}
+

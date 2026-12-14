@@ -1,0 +1,10 @@
+@include block(section) {
+  > div {
+    z-index: 1;
+
+    &.h-separator {
+      z-index: 1;
+    }
+  }
+
+}

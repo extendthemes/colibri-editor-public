@@ -1,0 +1,55 @@
+@import "widgets/woocommerce/component";
+.h-widget-area,
+.shortcode-widget-area {
+
+  @import "widgets/rss/component.scss";
+  @import "widgets/search/component.scss";
+
+
+  .widget {
+    overflow: hidden;
+  }
+
+  li.widget {
+    list-style-type: none;
+  }
+
+  ul {
+    list-style-type: none;
+    list-style-position: inside;
+  }
+
+  table[id='wp-calendar'] {
+    width: 100%;
+  }
+
+  .widget_media_image .wp-caption {
+    width: auto !important;
+    text-align: unset !important;
+    max-width: 100%;
+  }
+
+  .wp-caption {
+    background: transparent;
+    width: 100%;
+    border: none;
+    padding: 0;
+  }
+
+  .widget_text {
+    list-style-position: inside;
+  }
+
+
+
+  .wc-block-components-price-slider__controls:after,
+  .wc-block-components-price-slider__controls:before {
+    display: none !important
+  }
+  .wc-block-components-price-slider__actions:before,
+  .wc-block-components-price-slider__actions:after {
+    display: none;
+  }
+
+}
+

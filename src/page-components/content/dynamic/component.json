@@ -1,0 +1,32 @@
+{
+	"hop-post": {
+		"components": {
+			"HopPost": "./Post.vue"
+		},
+		"includeIn": []
+	},
+	"hop-archive": {
+		"components": {
+			"HopArchive": "./Archive.vue"
+		},
+		"includeIn": []
+	},
+	"hop-sidebar": {
+		"components": {
+			"HopSidebar": "./Sidebar.vue"
+		},
+    "panels": {
+      "content": "./../ui/ContentSidebar.vue"
+    },
+		"includeIn": []
+	},
+	"hop-main": {
+		"components": {
+			"HopMain": "./Main.vue"
+		},
+		"panels": {
+			"content": "./../ui/ContentMain.vue"
+		},
+		"includeIn": []
+	}
+}

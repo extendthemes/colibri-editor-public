@@ -1,0 +1,101 @@
+@import 'variables';
+
+@mixin colibri-button-colors($type, $bg-color, $text-color, $bg-color--hover) {
+  .colibri-button-color--#{$type}.el-button {
+    font-family: $sidebar-font-family;
+    background-color: $bg-color;
+    border-color: $bg-color;
+    color: $text-color;
+    fill: $text-color;
+
+    &:not(.is-disabled) {
+      &:hover {
+        background-color: $bg-color--hover;
+        border-color: $bg-color--hover;
+      }
+
+      &:focus {
+        border-color: $bg-color--hover;
+      }
+
+      &:active {
+        box-shadow: $theme-controls-box-shadow-active;
+      }
+    }
+
+    &.is-disabled,
+    &.is-disabled:hover {
+      background-color: white;
+      border-color: $theme-controls-disabled-color;
+      color: $theme-controls-disabled-color;
+      fill: $theme-controls-disabled-color;
+    }
+  }
+}
+
+
+.sidebar-button.colibri-button.el-button {
+  position: relative;
+  font-weight: 500;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  display: inline-flex;
+  &.sidebar-button--round {
+    border-radius: 15px;
+  }
+  &.sidebar-button--small {
+    font-size: 13px;
+    padding: 6px 14px;
+    &.sidebar-button--with-icon {
+      padding-left: 7px;
+      padding-right: 14px;
+    }
+  }
+
+  &.sidebar-button--tiny {
+    font-size: 10px;
+    padding: 3px 8px;
+    &.sidebar-button--with-icon {
+      padding-left: 4px;
+      padding-right: 8px;
+    }
+  }
+
+  .spread {
+    padding: 12px 40px 12px 40px;
+    border-radius: 60px;
+    text-transform: uppercase;
+  }
+  span {
+    display: flex;
+    align-items: center;
+  }
+  .sidebar-button__icon {
+    margin-right: 10px;
+  }
+  .sidebar-button__spinner-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .sidebar-button__spinner {
+    animation: rotating 1s linear infinite;
+  }
+}
+
+@include colibri-button-colors(
+                'primary',
+                $theme-controls-primary-color,
+                $theme-controls-text-color-with-primary-color-bg,
+                $theme-controls-primary-color-hover)
+
+@include colibri-button-colors('orange', #f79007, #fff, #F7B359);
+@include colibri-button-colors('blue',  $theme-controls-primary-color, $theme-controls-text-color-with-primary-color-bg, $theme-controls-primary-color-hover);
+@include colibri-button-colors('red', $theme-controls-red, #fff, $theme-controls-red-hover);

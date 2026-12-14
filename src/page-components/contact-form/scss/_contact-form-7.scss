@@ -1,0 +1,47 @@
+.wpcf7 {
+  input:not([type="file"]):not([type="radio"]):not([type="checkbox"]):not([type="submit"]),
+  select,
+  textarea {
+    display: block;
+    width: 100%;
+  }
+
+  label {
+    display: block;
+
+    > span {
+      display: block;
+    }
+  }
+
+  .wpcf7-select {
+
+    -webkit-appearance: listbox;
+  }
+  .wpcf7-checkbox,
+  .wpcf7-radio {
+    .wpcf7-list-item {
+      margin-bottom: 1em;
+      display: block;
+
+      label {
+        text-align: inherit !important;
+
+        > * {
+          display: inline-block;
+        }
+      }
+
+      .wpcf7-list-item-label {
+        margin: auto 8px;
+      }
+    }
+  }
+}
+
+
+.wpforms-container {
+  .wpform-error {
+    color: #990000 !important;
+  }
+}

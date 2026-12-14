@@ -1,0 +1,13 @@
+{
+	"hop-image-widget": {
+		"components": {
+			"HopImageWidget": "./ImageWidget.vue"
+		},
+		"panels": {
+			"content": "./../ui/ContentPanel.vue",
+			"basicStyle": "./../ui/BasicStyleGeneral.vue",
+			"style": "./../ui/StyleGeneral.vue"
+		},
+		"includeIn": []
+	}
+}

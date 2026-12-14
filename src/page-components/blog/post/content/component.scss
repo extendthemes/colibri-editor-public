@@ -1,0 +1,66 @@
+@import "blocks/blocks";
+
+.colibri-post-content {
+
+  @import "type";
+
+
+
+  figure:not([class*="wp-block"]){
+    display: block;
+  }
+
+  * {
+    text-align: initial;
+    font-family: inherit;
+    max-width: 100%;
+  }
+
+  ul, ol {
+    margin: auto 1.5em 1em 1.5em;
+
+    ul, ol {
+      margin: 0 0 0 1.5em;
+    }
+  }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: $spacer;
+    background-color: $table-bg;
+
+    th,
+    td {
+      padding: $table-cell-padding;
+      vertical-align: top;
+      border-top: $table-border-width solid $table-border-color;
+    }
+
+    thead th {
+      vertical-align: bottom;
+      border-bottom: (2 * $table-border-width) solid $table-border-color;
+    }
+
+    tbody + tbody {
+      border-top: (2 * $table-border-width) solid $table-border-color;
+    }
+
+    .table {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+  }
+
+  hr {
+    margin-top: $hr-margin-y;
+    margin-bottom: $hr-margin-y;
+    border: 0;
+    border-top: $hr-border-width solid $hr-border-color;
+  }
+
+  pre {
+    margin-bottom: $hr-margin-y;
+  }
+
+}

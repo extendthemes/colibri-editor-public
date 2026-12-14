@@ -1,0 +1,22 @@
+{
+	"hop-link-group": {
+		"components": {
+			"HopLinkGroup": "./LinkGroup.vue"
+		},
+		"panels": {
+			"content": "./ui/GroupContent.vue"
+		},
+		"includeIn": []
+	},
+	"hop-link": {
+		"components": {
+			"HopLink": "./Link.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue",
+			"style": "./../../components/sidebar/panels/AdvancedStylePanel.vue"
+		},
+		"includeIn": []
+	}
+}

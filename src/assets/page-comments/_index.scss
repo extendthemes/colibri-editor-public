@@ -1,0 +1,417 @@
+
+.page-comments {
+  .post-comments{
+
+    .comment-metadata * {
+      color: inherit;
+    }
+
+    .comment-author img {
+      box-sizing: initial;
+    }
+
+    .comment-author cite a {
+      color: inherit;
+      font: inherit;
+      line-height: inherit;
+    }
+
+    .comment-body .reply a {
+      display: block;
+    }
+
+    .comment-body {
+
+      .comment-content * {
+        color: inherit;
+      }
+
+      ul, ol {
+        margin: auto 1.5em 1em 1.5em;
+
+        ul, ol {
+          margin: 0 0 0 1.5em;
+        }
+      }
+    }
+
+    .comment-list {
+      &,
+      & .children {
+        list-style-type: none;
+      }
+    }
+
+    .comments-disabled {
+      text-align: center;
+      margin-bottom: 0;
+    }
+
+  }
+
+  .blog-post-comments-not-allow {
+    border-radius: 3px;
+    background-color: rgba(3, 169, 244, 0.05);
+    border: solid 1px rgba(3, 169, 244, 0.1);
+    padding-bottom: 20px;
+    padding-top: 20px;
+    text-align: center;
+
+    .blog-comments-not-allow-message {
+      font-weight: 800;
+      font-size: 16px;
+    }
+  }
+
+  .comment-respond {
+    .comment-form-comment {
+      label {
+        display: block;
+      }
+    }
+
+    .comment-form-author {
+      label {
+        display: block;
+      }
+    }
+
+    .comment-form-url {
+      label {
+        display: block;
+      }
+    }
+
+    .comment-form-email {
+      label {
+        display: block;
+      }
+    }
+
+    input,
+    textarea {
+      max-width: 100%;
+
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 200px;
+      resize: vertical;
+    }
+
+    input[type=submit] {
+      appearance: none;
+      cursor: pointer;
+    }
+  }
+}
+
+#colibri .page-comments .blog-post-comments {
+  border-top-width: 1px;
+  border-top-color: rgb(238, 238, 238);
+  border-top-style: solid;
+  border-right-width: 0px;
+  border-right-color: rgb(238, 238, 238);
+  border-right-style: solid;
+  border-bottom-width: 0px;
+  border-bottom-color: rgb(238, 238, 238);
+  border-bottom-style: solid;
+  border-left-width: 0px;
+  border-left-color: rgb(238, 238, 238);
+  border-left-style: solid;
+  padding-top: 15px;
+}
+
+#colibri .page-comments .comment.even {
+  background-color: #FFFFFF;
+  background-image: none;
+  border-top-width: 0px;
+  border-top-style: none;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  border-right-width: 0px;
+  border-right-style: none;
+  border-bottom-width: 0px;
+  border-bottom-style: none;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border-left-width: 0px;
+  border-left-style: none;
+  padding-top: 12px;
+  padding-right: 12px;
+  padding-bottom: 12px;
+  padding-left: 12px;
+}
+
+#colibri .page-comments .comment.odd {
+  background-color: rgba(166, 220, 244, 0.1);
+  background-image: none;
+  border-top-width: 0px;
+  border-top-style: none;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  border-right-width: 0px;
+  border-right-style: none;
+  border-bottom-width: 0px;
+  border-bottom-style: none;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border-left-width: 0px;
+  border-left-style: none;
+  padding-top: 12px;
+  padding-right: 12px;
+  padding-bottom: 12px;
+  padding-left: 12px;
+}
+
+#colibri .page-comments .comments-title {
+  font-family: Open Sans;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1.25em;
+  color: rgb(0, 0, 0);
+}
+
+#colibri .page-comments .comment-meta {
+  color: rgb(153, 153, 153);
+  margin-bottom: 16px;
+}
+
+#colibri .page-comments .comment-author img {
+  width: 30px;
+  height: 30px;
+  background-color: unset;
+  background-image: none;
+  border-top-width: 0px;
+  border-top-style: none;
+  border-top-left-radius: 300px;
+  border-top-right-radius: 300px;
+  border-right-width: 0px;
+  border-right-style: none;
+  border-bottom-width: 0px;
+  border-bottom-style: none;
+  border-bottom-left-radius: 300px;
+  border-bottom-right-radius: 300px;
+  border-left-width: 0px;
+  border-left-style: none;
+}
+
+#colibri .page-comments .comment-author .url {
+  font-weight: 600;
+  font-style: normal;
+  text-decoration: none;
+  color: rgb(51, 51, 51);
+  background-color: unset;
+  background-image: none;
+  margin-left: 5px;
+}
+
+#colibri .page-comments .comment-metadata {
+  text-decoration: none;
+  font-size: 14px;
+  color: rgb(153, 153, 153);
+  background-color: unset;
+  background-image: none;
+  transition-duration: 0.5s;
+}
+
+#colibri .page-comments .comment-metadata:hover {
+  color: rgb(0, 0, 0);
+}
+
+#colibri .page-comments .comment-metadata:hover {
+  color: rgb(0, 0, 0);
+}
+
+#colibri .page-comments .comment-content {
+  text-decoration: none;
+  font-size: 16px;
+  color: rgb(102, 102, 102);
+}
+
+#colibri .page-comments .comment-content p {
+  color: rgb(102, 102, 102);
+}
+
+#colibri .page-comments .comment-content a:hover {
+  color: rgb(2, 110, 159);
+}
+
+#colibri .page-comments .comment-body .reply a {
+  margin-bottom: 10px;
+  font-weight: 400;
+  text-transform: lowercase;
+  font-size: 1em;
+  line-height: 1.5;
+  color: #03a9f4;
+}
+
+#colibri .page-comments .comment-body .reply a:hover {
+  color: rgb(2, 110, 159);
+}
+
+#colibri .page-comments .comment-body .reply a:hover {
+  color: rgb(2, 110, 159);
+}
+
+#colibri .page-comments .children {
+  margin-left: 12px;
+}
+
+#colibri .page-comments .comments-disabled {
+  text-align: center;
+  margin-bottom: 0px;
+  text-decoration: none;
+  color: rgb(102, 102, 102);
+}
+
+#colibri .comment-respond {
+  border-top-width: 1px;
+  border-top-color: rgb(238, 238, 238);
+  border-top-style: solid;
+  border-right-width: 0px;
+  border-right-color: rgb(238, 238, 238);
+  border-right-style: solid;
+  border-bottom-width: 0px;
+  border-bottom-color: rgb(238, 238, 238);
+  border-bottom-style: solid;
+  border-left-width: 0px;
+  border-left-color: rgb(238, 238, 238);
+  border-left-style: solid;
+  padding-top: 15px;
+}
+
+#colibri .comment-respond .comment-reply-title {
+  font-weight: 600;
+  font-size: 1.25em;
+  color: rgb(0, 0, 0);
+}
+
+#colibri .comment-respond label {
+  color: rgb(102, 102, 102);
+  border-top-width: 0px;
+  border-top-style: none;
+  border-right-width: 0px;
+  border-right-style: none;
+  border-bottom-width: 0px;
+  border-bottom-style: none;
+  border-left-width: 0px;
+  border-left-style: none;
+}
+
+#colibri .comment-respond input:not([type="submit"]), #colibri .comment-respond textarea {
+  border-top-width: 1px;
+  border-top-color: rgb(238, 238, 238);
+  border-top-style: solid;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  border-right-width: 1px;
+  border-right-color: rgb(238, 238, 238);
+  border-right-style: solid;
+  border-bottom-width: 1px;
+  border-bottom-color: rgb(238, 238, 238);
+  border-bottom-style: solid;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border-left-width: 1px;
+  border-left-color: rgb(238, 238, 238);
+  border-left-style: solid;
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgb(102, 102, 102);
+  background-color: rgba(0, 0, 0, 0);
+  background-image: none;
+  padding-top: 5px;
+  padding-right: 5px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+}
+
+#colibri .comment-respond .comment-form [type="submit"] {
+  background-color: #03a9f4;
+  background-image: none;
+  border-top-width: 2px;
+  border-top-color: #03a9f4;
+  border-top-style: solid;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  border-right-width: 2px;
+  border-right-color: #03a9f4;
+  border-right-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #03a9f4;
+  border-bottom-style: solid;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border-left-width: 2px;
+  border-left-color: #03a9f4;
+  border-left-style: solid;
+  padding-top: 12px;
+  padding-right: 24px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  font-family: Open Sans;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 1px;
+  color: #FFFFFF;
+}
+
+#colibri .comment-respond .comment-form [type="submit"]:hover {
+  background-color: rgb(2, 110, 159);
+  border-top-color: rgb(2, 110, 159);
+  border-right-color: rgb(2, 110, 159);
+  border-bottom-color: rgb(2, 110, 159);
+  border-left-color: rgb(2, 110, 159);
+}
+
+#colibri .comment-respond .comment-form [type="submit"]:hover {
+  background-color: rgb(2, 110, 159);
+  border-top-color: rgb(2, 110, 159);
+  border-right-color: rgb(2, 110, 159);
+  border-bottom-color: rgb(2, 110, 159);
+  border-left-color: rgb(2, 110, 159);
+}
+
+#colibri .comment-respond .comment-form [type="submit"]:active {
+  background-color: #03a9f4;
+  background-image: none;
+  border-top-width: 2px;
+  border-top-color: #03a9f4;
+  border-top-style: solid;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  border-right-width: 2px;
+  border-right-color: #03a9f4;
+  border-right-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #03a9f4;
+  border-bottom-style: solid;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border-left-width: 2px;
+  border-left-color: #03a9f4;
+  border-left-style: solid;
+  padding-top: 12px;
+  padding-right: 24px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  font-family: Open Sans;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 1px;
+  color: #FFFFFF;
+}
+
+#colibri .comment-respond .comment-notes {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 14px;
+  color: rgb(153, 153, 153);
+}

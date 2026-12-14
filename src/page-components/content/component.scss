@@ -1,0 +1,8 @@
+[data-colibri-main-sidebar-col="1"] {
+  > .h-column,
+  > .h-sidebar {
+    margin-left: 0 !important;
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+  }
+}

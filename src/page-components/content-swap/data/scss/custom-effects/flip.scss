@@ -1,0 +1,30 @@
+@import './animations/flip';
+
+.flip-container {
+  perspective: 1000px;
+  .flipper {
+    transform-style: preserve-3d;
+    position: relative;
+    .front, .back {
+      transform-style: preserve-3d;
+    }
+  }
+  .back {
+    z-index: 9;
+  }
+  .front {
+    z-index: 10;
+  }
+  .cs-block-animation {
+    animation-duration: 1ms !important;
+  }
+}
+.front, .back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  backface-visibility: hidden;
+}
+
+
+

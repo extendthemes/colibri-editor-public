@@ -1,0 +1,12 @@
+@import 'variables/colors';
+@import 'variables/box-shadow';
+@import 'variables/fonts';
+@import 'variables/sizes';
+@mixin colibri-add-elements-svg {
+  svg, span {
+    vertical-align: middle;
+    fill: white;
+    height: 21px !important;
+    width: 21px !important;
+  }
+}

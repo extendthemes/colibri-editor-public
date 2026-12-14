@@ -1,0 +1,30 @@
+@import "bem.scss";
+@import './bootstrap/scss/ui-bootstrap-custom.scss';
+@import '../page-components/row/component.scss';
+@import '../page-components/column/component.scss';
+@import './layout/ui-style.scss';
+@import './global.css';
+@import './wordpress/customizer';
+
+
+.h-row {
+  box-sizing: border-box;
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+
+.el-tooltip__popper[class*="leave"] {
+  transition: none !important;
+}
+
+.el-tooltip__popper {
+  transition-duration: .2s !important;
+  transition-delay: .3s !important;
+}
+
+
+
+

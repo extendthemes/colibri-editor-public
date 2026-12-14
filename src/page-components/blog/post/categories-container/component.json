@@ -1,0 +1,12 @@
+{
+	"hop-post-categories-container": {
+		"components": {
+			"HopPostCategoriesContainer": "./CategoriesContainer.vue"
+		},
+		"panels": {
+			"content": "@/page-components/row/ui/Content",
+			"basicStyle": "@/page-components/row/ui/BasicStyle"
+		},
+		"includeIn": []
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"hop-wc-product-images": {
+		"components": {
+			"HopWcProductImages": "./ProductImages.vue"
+		},
+		"panels": {
+			"style": "./ui/Style.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": false
+	}
+}

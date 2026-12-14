@@ -1,0 +1,15 @@
+{
+	"hop-vertical-menu": {
+		"components": {
+			"HopVerticalMenu": "./VerticalMenu"
+		},
+		"panels": {
+			"content": "@/page-components/menu/ui/Content",
+			"style": "@/page-components/menu/ui/Style",
+			"basicStyle": "./ui/BasicStyle"
+		},
+		"includeIn": [
+			"pro"
+		]
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"hop-down-arrow": {
+		"components": {
+			"HopDownArrow": "./DownArrow.vue"
+		},
+    "panels": {},
+		"includeIn": []
+	}
+}

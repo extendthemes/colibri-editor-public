@@ -1,0 +1,68 @@
+.colibri-pro-item {
+  position: relative;
+
+  @mixin banner-size($banner-height) {
+    height: $banner-height;
+    line-height: $banner-height;
+  }
+
+  @mixin banner-size--small() {
+    padding: 0 7px;
+    font-size: 9px;
+    @include banner-size(16px);
+  }
+
+  @mixin banner-size--big() {
+    padding: 0 9px;
+    font-size: 11px;
+    @include banner-size(20px);
+  }
+
+  @mixin banner-position--top-right() {
+    top: 5px;
+    right: 5px;
+  }
+  @mixin banner-position--center-right() {
+    top: 50%;
+    transform: translateY(-50%);
+    right: 5px;
+  }
+  @mixin banner-base-style() {
+    position: absolute;
+    background-color: #d0021b;
+    color: white;
+    border-radius: 3px;
+  }
+
+  .colibri-pro-item__badge {
+    @include banner-base-style();
+  }
+
+  &.sidebar-select-button,
+  &.el-select-dropdown__item,
+  &.element-card {
+    .colibri-pro-item__badge {
+      @include banner-size--small();
+      @include banner-position--center-right();
+    }
+  }
+
+  &.select-with-icon-grid-item,
+  &.category-item {
+    .colibri-pro-item__badge {
+      @include banner-size--big();
+      @include banner-position--top-right();
+    }
+  }
+
+  &.right {
+    .colibri-pro-item__badge {
+      @include banner-size--big();
+      @include banner-position--top-right();
+    }
+  }
+
+  &.el-select-dropdown__item {
+    padding-right: 50px;
+  }
+}

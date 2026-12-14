@@ -1,0 +1,13 @@
+{
+	"hop-external": {
+		"components": {
+			"HopExternal": "./ExternalContent.vue"
+		},
+		"panels": {
+			"content": "./ui/EmptySidebar.vue",
+			"basicStyle": "./ui/EmptySidebar.vue",
+			"style": "./ui/EmptySidebar.vue"
+		},
+		"includeIn": []
+	}
+}

@@ -1,0 +1,18 @@
+@include block(button) {
+  cursor: pointer;
+  text-decoration: none;
+
+  @include element(outer) {
+    vertical-align: middle;
+  }
+  @include element(icon) {
+    line-height: 0;
+    display: inline-block;
+    fill: currentColor;
+    box-sizing: content-box;
+  }
+}
+
+.x-container-inner {
+  font-size: 0;
+}

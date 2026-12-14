@@ -1,0 +1,207 @@
+@import 'variables';
+
+#quill-editor.quill-editor {
+  position: relative;
+  z-index: 1000;
+}
+
+
+.ql-tooltip a{
+  color: #06c !important;
+}
+
+.ql-tooltip, .ql-tooltip * {
+  font-size:12px;
+  font-family: $sidebar-font-family !important;
+}
+
+.ql-snow .ql-tooltip {
+  border: 1px solid #ccc;
+  box-shadow: 0px 0px 5px #ddd;
+  padding: 5px 12px;
+  white-space: nowrap;
+  border-radius: 0;
+
+  background-color: #ffffff;
+  color: #000;
+}
+
+.ql-bubble .ql-tooltip {
+  z-index: 99999;
+}
+
+.h-disable-hover {
+  .quill-editor {
+    pointer-events: none;
+  }
+}
+
+.h-ui-text-editing-overlay {
+    position: absolute;
+    z-index: 0;
+    width: auto;
+    top: -20%;
+    bottom: -20%;
+    display: block;
+    right: -10%;
+    left: -10%;
+}
+
+#quill-toolbar {
+  background-color: $toolbar-background-color;
+  z-index: 99999;
+  color: white;
+  fill: white;
+  display: flex;
+  font-size: 16px;
+  border-radius: 3px;
+
+  .font-size-control {
+    width: 40px;
+  }
+
+  > .el-popper {
+    display: flex;
+  }
+
+  .ql-formats {
+    align-items: center;
+  }
+  .headers {
+    width: 100px;
+  }
+
+  .font-weight {
+    width: 70px;
+  }
+
+  .quill-editor.disabled .ql-toolbar {
+    display: none;
+  }
+
+  .ql-header-container {
+    padding: 4px;
+    border-right: 1px solid $toolbar-separator-color;
+  }
+
+  .ql-header-container,
+  .ql-element:not(button) {
+    min-width: 40px;
+    border-right: 1px solid $toolbar-separator-color;
+    display: inline-flex;
+    align-items: center;
+  }
+  .ql-element:not(button) {
+    height: 100%;
+  }
+  .ql-header {
+    height: $control-height;
+  }
+
+  .ql-element-inner {
+    width: auto;
+    padding: 4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    .el-input__inner {
+      background-color: transparent;
+      border: none;
+      color: white;
+    }
+    ::placeholder {
+      color:white;
+    }
+  }
+  .ql-picker-label {
+    background-color: white;
+  }
+  .ql-picker-label::before {
+    line-height: normal;
+    align-items: center;
+  }
+  .font-select-container {
+    width: 100px;
+  }
+  .ql-picker-label {
+    -webkit-appearance: none;
+    background-color: #fff;
+    background-image: none;
+    border-radius: 4px;
+    border: 1px solid #dcdfe6;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    color: #606266;
+    display: inline-block;
+    outline: 0;
+    padding: 0 15px;
+    -webkit-transition: border-color 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+    transition: border-color 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+    width: 100%;
+    font-size: 12px;
+    font-family: $sidebar-font-family;
+    line-height: 32px;
+    height: 32px;
+    font-weight: 400;
+  }
+  .ql-icons-container {
+    .ql-script-container {
+      height: 100%;
+      display: inline-flex;
+      align-items: center;
+    }
+    .ql-script, .ql-icon {
+      &.ql-icon--custom {
+        svg {
+          fill: white
+        }
+        &:hover {
+          svg {
+            fill: $text-color-selected;
+          }
+        }
+
+      }
+
+      .ql-fill {
+        fill: white;
+        stroke: white;
+      }
+      .ql-stroke{
+        stroke: white;
+      }
+
+      &:hover {
+        .ql-stroke{
+          stroke: $text-color-selected;
+        }
+        .ql-fill {
+          fill: $text-color-selected;
+          stroke: $text-color-selected;
+        }
+      }
+    }
+    .ql-script-container.ql-active, .ql-active.ql-icon {
+      background: #555;
+    }
+    .ql-icon {
+      width: 40px;
+      height: 100%;
+      padding: 0 5px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+
+
+      svg {
+        height: 18px !important;
+      }
+    }
+    .ql-icon-separator {
+      height: 100%;
+      border-right: 1px solid $toolbar-separator-color;
+    }
+  }
+
+}

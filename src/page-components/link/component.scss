@@ -1,0 +1,15 @@
+@include block(link) {
+  display: block;
+
+  cursor: pointer;
+  text-decoration: none;
+
+
+  @include element(icon) {
+    line-height:0;
+    display: inline-block;
+    fill:currentColor;
+    box-sizing: content-box;
+    vertical-align: middle;
+  }
+};

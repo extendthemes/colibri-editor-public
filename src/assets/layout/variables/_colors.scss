@@ -1,0 +1,55 @@
+$text-color: #606266;
+$background-color: white;
+$border-color: $theme-controls-border-color;
+$icon-color: #b9c8dd;
+
+$text-color-selected: $theme-controls-text-color-with-background-color-bg;
+$background-color-selected: $theme-controls-primary-color-background;
+$border-color-selected: $theme-controls-primary-color;
+
+
+$text-color-hover: $theme-controls-text-color-with-primary-color-bg;
+$background-color-hover: $theme-controls-primary-color;
+$border-color-hover:  $theme-controls-primary-color;
+
+
+$border-color-focus: $border-color-hover;
+
+
+$label-text-color: #666666;
+$label-collapse-head-color:#131313;
+
+$sidebar-background-color: #ededed;
+$sidebar-border-color: #e4e7ed;
+
+$panel-background-color: white;
+
+$panel-header-background-color: #303133;
+$panel-header-text-color: #ffffff;
+$panel-header-border-color: rgba(255,255,255, 0.3);
+
+
+$panel-header-background-color-selected: white;
+$panel-header-text-color-selected: $text-color-selected;
+
+$layout-preview-inner-background-color: #e6f1fc;
+$layout-preview-inner-border-color: #ffffff;
+
+$layout-preview-container-border-color: $border-color;
+
+$control-tabs-background-color: #f0f2f5;
+$control-tabs-text-color: #303133;
+
+$control-tabs-background-color-selected: white;
+$control-tabs-text-color-selected: $text-color-selected;
+
+$control-tabs-text-color-hover: $text-color-selected;
+
+
+$select-separator-option-fill-color: #bec9d6;
+
+$side-control-button-text-color: #c0c4cc;
+$side-label-text-color: #909399;
+
+$toolbar-background-color: #0e1533;
+$toolbar-separator-color: rgba(255, 255, 255, 0.3);

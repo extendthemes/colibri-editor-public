@@ -1,0 +1,15 @@
+{
+  "hop-text-carousel-item": {
+    "components": {
+      "HopTextCarouselItem": "./TextCarouselItem.vue"
+    },
+    "panels": {
+      "content": "./ui/Content.vue",
+      "basicStyle": "@/page-components/swiper/children/swiper-item/ui/BasicStyle.vue",
+      "style": "@/components/sidebar/panels/AdvancedStylePanel.vue"
+    },
+    "includeIn": [
+      "pro"
+    ]
+  }
+}

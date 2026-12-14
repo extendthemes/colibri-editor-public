@@ -1,0 +1,8 @@
+@import 'variables';
+
+.ps:hover>.ps__scrollbar-y-rail:hover>.ps__scrollbar-y {
+    background-color: $theme-controls-primary-color;
+}
+.ps>.ps__scrollbar-y-rail>.ps__scrollbar-y {
+    background-color: $theme-controls-primary-color-hover;
+}

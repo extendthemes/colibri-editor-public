@@ -1,0 +1,13 @@
+{
+	"hop-pages-widget": {
+		"components": {
+			"HopPagesWidget": "./PagesWidget.vue"
+		},
+		"panels": {
+			"content": "./../ui/ContentPanel.vue",
+			"basicStyle": "./../ui/BasicStyleGeneral.vue",
+			"style": "./../ui/StyleGeneral.vue"
+		},
+		"includeIn": []
+	}
+}

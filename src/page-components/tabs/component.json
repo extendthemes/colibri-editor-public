@@ -1,0 +1,15 @@
+{
+	"hop-tabs": {
+		"components": {
+			"HopTabs": "./Tabs.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"style": "./../../components/sidebar/panels/AdvancedStylePanel.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": [
+			"pro"
+		]
+	}
+}

@@ -1,0 +1,8 @@
+{
+	"hop-offscreen-panel": {
+		"components": {
+			"HopOffscreenPanel": "./OffscreenPanel.vue"
+		},
+		"includeIn": []
+	}
+}

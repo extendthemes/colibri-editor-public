@@ -1,0 +1,12 @@
+{
+	"hop-row": {
+		"components": {
+			"HopRow": "./Row.vue"
+		},
+		"panels": {
+			"content": "./ui/Content",
+			"basicStyle": "./ui/BasicStyle"
+		},
+		"includeIn": []
+	}
+}

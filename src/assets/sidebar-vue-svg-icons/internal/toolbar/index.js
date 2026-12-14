@@ -1,0 +1,8 @@
+require('./clear')
+require('./italic')
+require('./link')
+require('./ordered-list')
+require('./tab-left-custom')
+require('./tab-right-custom')
+require('./underline')
+require('./unordered-list')

@@ -1,0 +1,13 @@
+{
+	"hop-navigation-menu-widget": {
+		"components": {
+			"HopNavigationMenuWidget": "./NavigationMenuWidget.vue"
+		},
+		"panels": {
+			"content": "./../ui/ContentPanel.vue",
+			"basicStyle": "./../ui/BasicStyleGeneral.vue",
+			"style": "./../ui/StyleGeneral.vue"
+		},
+		"includeIn": []
+	}
+}

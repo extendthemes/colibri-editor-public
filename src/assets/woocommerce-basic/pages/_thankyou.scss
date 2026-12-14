@@ -1,0 +1,33 @@
+
+.woocommerce-order-received.woocommerce-page {
+
+  @media (max-width: 767px) {
+    .woocommerce-order {
+      display: grid;
+
+      section {
+        width: auto;
+      }
+
+      .woocommerce-order-details {
+        margin-right: 0;
+      }
+
+      .woocommerce-customer-details {
+        margin-left: 0;
+
+        .woocommerce-column--shipping-address.col-2 {
+          .woocommerce-column__title {
+            margin-top: 1rem;
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 1024px) {
+    ul.woocommerce-thankyou-order-details {
+      flex-wrap: wrap;
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+	"hop-meta-widget": {
+		"components": {
+			"HopMetaWidget": "./MetaWidget.vue"
+		},
+		"panels": {
+			"content": "./../ui/ContentPanel.vue",
+			"basicStyle": "./../ui/BasicStyleGeneral.vue",
+			"style": "./../ui/StyleGeneral.vue"
+		},
+		"includeIn": []
+	}
+}

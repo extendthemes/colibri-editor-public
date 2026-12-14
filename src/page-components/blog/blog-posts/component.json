@@ -1,0 +1,11 @@
+{
+  "hop-blog-list": {
+    "components": {
+      "HopBlogList": "./BlogList.vue"
+    },
+    "panels": {
+      "content": "./ui/Content.vue"
+		},
+		"includeIn": []
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "hop-back-to-top": {
+    "components": {
+      "HopBackToTop": "./BackToTop.vue"
+    },
+    "panels": {},
+    "includeIn": [
+      "internal"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+	"hop-down-arrow-scroll-icon": {
+		"components": {
+			"HopDownArrowScrollIcon": "./DownArrowScrollIcon.vue"
+		},
+		"panels": {
+			"content": "@/page-components/scroll-to/sub-components/down-arrow/slots/icon/ui/Content.vue",
+      "basicStyle": "@/page-components/icon/ui/BasicStyle.vue"
+		},
+		"includeIn": []
+	}
+}

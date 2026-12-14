@@ -1,0 +1,21 @@
+@import 'variables';
+
+.sidebar-container {
+
+    .el-collapse-item__header {
+        font-size: 14px;
+        font-weight: 500;
+        height: 40px;
+        line-height: 40px;
+        color: $label-collapse-head-color,
+    }
+
+    .el-collapse-item__header.is-active {
+        color: $text-color-selected;
+        border-left-color: $border-color-selected;
+    }
+
+    .el-collapse-item__arrow {
+        line-height: 40px;
+    }
+}

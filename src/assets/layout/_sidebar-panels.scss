@@ -1,0 +1,23 @@
+@import 'variables';
+
+
+
+.sidebar-container {
+  background-color: $sidebar-background-color;
+  border: 1px solid $sidebar-border-color;
+  border-top-width: 0px;
+  border-left-width: 0px;
+  height: 100%;
+
+  .el-loading-mask {
+    z-index: 99999;
+  }
+}
+
+.advance-sidebar-panel {
+  margin-bottom: 5px;
+  background: white;
+  border-top: 1px solid #d3d3d3;
+  border-bottom: 1px solid #d3d3d3;
+}
+

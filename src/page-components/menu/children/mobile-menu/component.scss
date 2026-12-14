@@ -1,0 +1,73 @@
+@import './children/offscreen-panel/component';
+
+.offscreen-overlay {
+  z-index: 20000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: none;
+}
+
+.h-offcanvas-opened {
+  display: block;
+}
+
+.h-hamburger-icon {
+  box-sizing: content-box;
+}
+
+.admin-bar .h-offcanvas-panel {
+  padding-top: 32px;
+  margin-top: 0;
+}
+
+@media screen and (max-width: 782px) {
+  .admin-bar .h-offcanvas-panel {
+    padding-top: 45px;
+    margin-top: 0;
+  }
+}
+
+.h-offcanvas-panel {
+  z-index: 20001;
+  padding: initial;
+  position: fixed;
+  height: 100%;
+  top: 0;
+  right: 0;
+  overflow-y: auto;
+
+
+
+  .offscreen-content {
+    flex-grow: 1;
+    position: relative;
+  }
+
+  .offscreen-header,
+  .offscreen-footer {
+    flex-grow: 0;
+    position: relative;
+
+    .h-ui-empty-state.sortable-ignore {
+      min-height: 100px;
+      position: relative;
+    }
+  }
+
+  &.colibri-animated{
+    animation-duration: 500ms;
+  }
+
+}
+
+.h-hamburger-button {
+  display: inline-block;
+
+  .h-icon-svg svg {
+    display: inline;
+  }
+
+}

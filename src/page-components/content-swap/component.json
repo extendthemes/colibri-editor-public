@@ -1,0 +1,24 @@
+{
+	"hop-content-swap": {
+		"components": {
+			"HopContentSwap": "./ContentSwap.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": []
+	},
+	"hop-content-swap-default": {
+		"components": {
+			"HopContentSwapDefault": "./content-default/ContentSwapDefault"
+		},
+		"includeIn": []
+	},
+	"hop-content-swap-hover": {
+		"components": {
+			"HopContentSwapHover": "./content-hover/ContentSwapHover"
+		},
+		"includeIn": []
+	}
+}

@@ -1,0 +1,50 @@
+.has-offcanvas-none {
+  .h-main-menu {
+    display: block
+  }
+  .h-hamburger-button {
+    display: none;
+  }
+}
+.has-offcanvas-mobile {
+  .h-main-menu {
+    display: none
+  }
+  .h-hamburger-button {
+    display: inline-block
+  }
+  @media (min-width: 767px) {
+    .h-main-menu {
+      display: block
+    }
+    .h-hamburger-button {
+      display: none
+    }
+  }
+}
+
+.has-offcanvas-tablet {
+  .h-main-menu {
+    display: none
+  }
+  .h-hamburger-button {
+    display: inline-block
+  }
+  @media (min-width: 1024px) {
+    .h-main-menu {
+      display: block;
+    }
+    .h-hamburger-button {
+      display: none;
+    }
+  }
+}
+
+.has-offcanvas-desktop {
+  .h-main-menu {
+    display: none
+  }
+  .h-hamburger-button {
+    display: inline-block
+  }
+}

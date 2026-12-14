@@ -1,0 +1,13 @@
+{
+	"hop-wc-product-price": {
+		"components": {
+			"HopWcProductPrice": "./ProductPrice.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue",
+			"style": "./ui/Style.vue"
+		},
+		"includeIn": false
+	}
+}

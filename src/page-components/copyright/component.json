@@ -1,0 +1,12 @@
+{
+	"hop-copyright": {
+		"components": {
+			"HopCopyright": "./Component.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": []
+	}
+}

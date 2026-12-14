@@ -1,0 +1,42 @@
+.comment-respond {
+  .comment-form-comment {
+    label {
+      display: block;
+    }
+  }
+
+  .comment-form-author {
+    label {
+      display: block;
+    }
+  }
+
+  .comment-form-url {
+    label {
+      display: block;
+    }
+  }
+
+  .comment-form-email {
+    label {
+      display: block;
+    }
+  }
+
+  input,
+  textarea {
+    max-width: 100%;
+
+  }
+
+  textarea {
+    width: 100%;
+    min-height: 200px;
+    resize: vertical;
+  }
+
+  input[type=submit] {
+    appearance: none;
+    cursor: pointer;
+  }
+}

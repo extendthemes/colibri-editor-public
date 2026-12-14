@@ -1,0 +1,76 @@
+.colibri_search_input{
+  flex: auto;
+  width: auto;
+  height: 40px;
+  color:black;
+  min-width: 100px;
+}
+
+.colibri_logo_hide{
+  display:none;
+}
+
+.colibri_search_button{
+  height: 40px;
+  border: none;
+  float: right;
+  cursor:pointer;
+}
+
+.colibri_search_form{
+  margin-bottom: 0;
+}
+
+.colibri_search_container{
+  overflow: hidden;
+}
+
+.colibri_logo_fancybox .fancybox-slide>*{
+  background: transparent;
+  width: 100%;
+}
+
+.colibri_logo_fancybox  .fancybox-close-small{
+  display: none;
+}
+
+.colibri_logo_fancybox .colibri_search_input{
+  width: 50%;
+  flex:none;
+}
+.colibri_logo_fancybox .d-flex{
+  justify-content: center;
+}
+
+.colibri_logo_fancybox .colibri_logo_hide{
+  display: block;
+}
+
+.colibri_logo_fancybox .colibri_search_button{
+  display: none;
+}
+
+
+.colibri_search_container {
+  .h-component-overlay.h-ui-selected {
+    box-shadow: none;
+  }
+}
+
+#colibri .colibri_search_container .colibri_search_input::placeholder {
+  font-size: inherit;
+
+  text-transform: inherit;
+  font-family: inherit;
+  text-decoration: none;
+  letter-spacing: inherit;
+  font-style: inherit;
+  font-weight: inherit;
+  color: inherit;
+
+}
+.colibri_logo_fancybox .fancybox-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

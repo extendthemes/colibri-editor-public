@@ -1,0 +1,52 @@
+@import 'variables';
+
+.image-picker-container {
+  border: 1px solid $theme-controls-primary-color;
+  cursor: pointer;
+  height: 200px;
+  background-color: white;
+  width: 100%;
+  position: relative;
+
+}
+
+.sidebar-2-columns .image-picker-container {
+  height: 100px;
+}
+
+.image-picker-inner {
+  background-color: $theme-controls-primary-color-background;
+  color: $theme-controls-text-color-with-background-color-bg;
+  font-size: 24px;
+
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.image-picker-delete {
+  border: 1px solid $border-color-selected;
+  background-color: $background-color-selected;
+  color: $text-color-selected;
+  position: absolute;
+  bottom: 5px;
+  width: calc(100% - 10px);
+  margin-left: 5px;
+  margin-right: 5px;
+  text-align: center;
+  padding: 5px;
+  font-size: 12px;
+  text-transform: uppercase;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.media-picker-icon {
+  fill: $text-color-selected;
+}

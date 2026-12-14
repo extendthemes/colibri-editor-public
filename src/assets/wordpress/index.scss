@@ -1,0 +1,11 @@
+@import 'accesibility';
+@import 'alignments';
+@import 'wp-core';
+
+.wp-block-embed__wrapper, .wp-block-embed__wrapper * {
+  width: 100% !important;
+}
+
+pre {
+  white-space: pre-line;
+}

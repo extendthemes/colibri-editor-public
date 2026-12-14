@@ -1,0 +1,8 @@
+{
+	"hop-wc-product-summary": {
+		"components": {
+			"HopWcProductSummary": "./ProductSummary.vue"
+		},
+		"includeIn": false
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"hop-post-loop": {
+		"components": {
+			"HopPostLoop": "./Loop.vue"
+		},
+    "panels": {
+      "content": "./ui/Content.vue",
+      "basicStyle": "@/page-components/row/ui/BasicStyle"
+    },
+		"includeIn": []
+	}
+}

@@ -1,0 +1,35 @@
+@import "sub-components/down-arrow/component";
+@import "sub-components/back-to-top/component";
+.h-scroll-to__outer{
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  z-index: 10000;
+  > * {
+    cursor: pointer;
+  }
+}
+.move-down-bounce {
+  animation-name: move-down-bounce;
+}
+@keyframes move-down-bounce {
+  0%,100%,20%,50%,80% {
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -webkit-transform: translateY(0);
+    transform: translateY(0)
+  }
+
+  40% {
+    -moz-transform: translateY(-20px);
+    -ms-transform: translateY(-20px);
+    -webkit-transform: translateY(-20px);
+    transform: translateY(-20px)
+  }
+
+  60% {
+    -moz-transform: translateY(-10px);
+    -ms-transform: translateY(-10px);
+    -webkit-transform: translateY(-10px);
+    transform: translateY(-10px)
+  }
+}

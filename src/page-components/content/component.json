@@ -1,0 +1,18 @@
+{
+	"hop-page-content": {
+		"components": {
+			"HopPageContent": "./PageContent.vue"
+		},
+		"includeIn": []
+	},
+	"hop-content": {
+		"components": {
+			"HopContent": "./Content.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": []
+	}
+}

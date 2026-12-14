@@ -1,0 +1,40 @@
+@import './horizontal-menu/arrow-icons';
+
+.h-dropdown-menu > div > .colibri-menu-container > {
+  ul.colibri-menu {
+
+    svg.svg-inline--fa {
+      transition-duration: 0s;
+    }
+
+    li {
+      > ul.open-reverse {
+        right: 100%;
+        left: initial;
+      }
+
+      > ul {
+        top: -10000000000000px;
+        opacity: 0;
+
+        li a svg.svg-inline--fa {
+          right: 0;
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+        }
+      }
+
+      &.hover >,
+      &:hover >,
+      > a:focus + {
+        ul {
+          top: 0;
+          opacity: 1;
+          height: auto;
+          overflow: visible;
+        }
+      }
+    }
+  }
+}

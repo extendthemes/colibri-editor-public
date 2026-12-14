@@ -1,0 +1,12 @@
+{
+	"hop-loop-item": {
+		"components": {
+			"HopLoopItem": "./LoopItem.vue"
+		},
+		"panels": {
+      "content": "./ui/LoopItemContent.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": []
+	}
+}

@@ -1,0 +1,22 @@
+.widget.widget_product_search button[type="submit"] {
+  display: none;
+}
+
+.woocommerce {
+  .widget_search {
+    border: none !important;
+    .wp-block-search__button-outside {
+      .wp-block-search__label {
+        margin-bottom: 10px;
+        display: inline-block;
+        font-weight: 700;
+      }
+
+      .wp-block-search__inside-wrapper {
+        .wp-block-search__input {
+          background: white !important;
+        }
+      }
+    }
+  }
+}

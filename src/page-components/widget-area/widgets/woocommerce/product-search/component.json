@@ -1,0 +1,13 @@
+{
+  "hop-widget-woo-product-search": {
+    "components": {
+      "HopWidgetWooProductSearch": "./ProductSearch.vue"
+    },
+    "panels": {
+      "content": "./../../ui/ContentPanel.vue",
+      "basicStyle": "./../../ui/BasicStyleGeneral.vue",
+      "style": "./../../ui/StyleGeneral.vue"
+    },
+    "includeIn": []
+  }
+}

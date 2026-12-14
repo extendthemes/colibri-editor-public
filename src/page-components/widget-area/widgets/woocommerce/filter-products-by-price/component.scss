@@ -1,0 +1,54 @@
+.widget_price_filter {
+
+  .price_slider_amount {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+
+    .price_label {
+      margin-bottom: 0.75rem !important;
+    }
+    button{
+      order: 2;
+      margin-bottom: 0.75rem !important;
+      min-width: 0 !important;
+    }
+  }
+}
+.wp-block-woocommerce-price-filter {
+  --colibri-primary-color: #03a9f4;
+
+  .wc-block-components-price-slider__range-input-wrapper {
+    background: #ededed;
+  }
+  .wc-block-components-price-slider__range-input {
+    height: 0px !important;
+    line-height: 1.65em !important;
+    &::-webkit-slider-thumb {
+      background: var(--colibri-primary-color) !important;
+      border-color:  var(--colibri-primary-color) !important;
+    }
+    &:focus::-webkit-slider-thumb {
+      background: #1e1e1e !important;
+      border-color:  #1e1e1e !important;
+    }
+  }
+  .wc-block-components-price-slider__range-input-progress {
+    color: var(--colibri-primary-color);
+    --track-background: linear-gradient(to right,transparent var(--low),var(--range-color) 0,var(--range-color) var(--high),transparent 0) no-repeat 0 100% /100% 100%;
+    --range-color: currentColor;
+    background: var(--track-background);
+    height: 4px;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+  }
+  .wc-block-components-filter-reset-button {
+    color:var(--colibri-primary-color);
+  }
+}
+.woocommerce-page .content .h-section .widget_price_filter .price_slider_amount button.button {
+  padding: 0.35rem 1.2rem !important;
+}

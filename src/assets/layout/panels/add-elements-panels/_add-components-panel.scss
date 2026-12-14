@@ -1,0 +1,80 @@
+.add-components-panel-container {
+  .el-collapse {
+    .el-collapse-item__content {
+      background-color: #f8f8fa;
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  .container-element-item {
+    .element-card-row {
+      margin-bottom: -5px;
+      display: flex;
+      flex-wrap: wrap;
+      flex-basis: auto;
+
+      .element-item {
+        margin-bottom: 5px;
+        width: 50%;
+        display: inline-block;
+
+        &:nth-child(odd) {
+          padding-left: 20px;
+        }
+
+        &:nth-child(even) {
+          padding-right: 20px;
+        }
+
+        .element-card {
+          cursor: move;
+          width: 100%;
+          height: 40px;
+          padding-left: 12px;
+          padding-right: 12px;
+          text-transform: none;
+          border: 1px solid transparent;
+          &:hover {
+            background-color: #ffffff;
+            border-color: $theme-controls-border-color;
+            border-radius: 3px;
+
+            .element-card-icon {
+              svg {
+                fill: $theme-controls-primary-color;
+              }
+            }
+          }
+
+          &--with-pro-badge {
+            opacity: $theme-controls-disabled-opacity;
+            cursor: not-allowed;
+          }
+
+          .element-card-title {
+            font-size: 12px;
+            font-weight: 500;
+            font-style: normal;
+            font-stretch: normal;
+            line-height: normal;
+            letter-spacing: normal;
+            color: #4a4a4a;
+          }
+
+          .element-card-icon {
+            padding-right: 7px;
+
+            .colibri-icon-default {
+              color: $theme-controls-primary-color;
+              font-size: 20px;
+              text-align: center;
+              line-height: normal;
+              display: block;
+            }
+          }
+        }
+      }
+    }
+  }
+}

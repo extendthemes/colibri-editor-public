@@ -1,0 +1,115 @@
+
+
+$color-1: #03a9f4;
+$color-2: #FF9800;
+$color-3: #fbc02d;
+$color-4: #8c239f;
+$color-5: #ff3369;
+$color-6: #343a40;
+
+$color-error: #f03c69;
+$color-success: #35beb1;
+$color-warning: #f7ba45;
+$color-focus: #1c86f2;
+
+$color-text: #8E9DAE;
+$color-headings: #3C424F;
+
+$color-link: $color-1;
+$color-link-hover: lighten($color-1, 10%);
+
+$color-button-primary: $color-1;
+$color-button-primary-text: #fff;
+$color-button-secondary: #313439;
+$color-button-secondary-text: #fff;
+$monospace-font-family: Consolas, Monaco, 'Courier New', monospace;
+
+$color-black: #4a4a4a;
+$color-darkgray: #313439;
+$color-midgray: #676b72;
+$color-gray: #bdbdbd;
+$color-lightgray: #f1f1f1;
+$color-silver: #e0e1e1;
+$color-aluminum: #f8f8f8;
+$color-white: #ffffff;
+$color-hero-main-button: #f5b219;
+
+$text-margin-bottom: '16px';
+
+
+$base-line: 1.5rem;
+$base-line-smaller: 1rem;
+$base-line-small: 1rem;
+$base-line-big: 1.75rem;
+$base-line-large: 2rem;
+
+time, cite, small, figcaption {
+  font-size: 87.5%;
+}
+
+cite {
+  opacity: .6;
+}
+
+code {
+  background: #4a4a4a;
+  display: inline-block;
+  padding: 0.5em 1.5em;
+  margin-bottom: 1em;
+  color: #eaeaea;
+}
+
+mark {
+  background: $color-warning;
+}
+
+samp {
+  color: #fff;
+  background: $color-focus;
+}
+
+kbd {
+  border: 1px solid rgba(0, 0, 0, .1);
+}
+
+pre, code, samp, var, kbd {
+  font-family: $monospace-font-family;
+}
+
+pre, code, samp, var, kbd, mark {
+  font-size: 87.5%;
+}
+
+pre,
+pre code {
+  background:rgba(248, 248, 248, 0.46);
+  padding: 0;
+  top: 0;
+  display: block;
+  line-height: $base-line-small;
+  color: rgba($color-text, .85);
+  white-space: pre-wrap;
+}
+
+pre {
+  padding: 1rem;
+}
+
+
+figure figcaption {
+  position: relative;
+  top: -0.5rem;
+}
+
+figure pre {
+  background: none;
+  border: 1px solid rgba(0, 0, 0, .1);
+  border-radius: 4px;
+}
+
+figure {
+  & .video-container,
+  & pre {
+    margin-bottom: $text-margin-bottom/2;
+  }
+}

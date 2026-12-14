@@ -1,0 +1,176 @@
+.single-product.woocommerce-page {
+
+  .product {
+    background-color: #ffffff;
+    border: 1px solid #e0e1e1;
+    box-shadow: none;
+    padding: 1rem;
+    margin-bottom: 50px;
+    @media (min-width: 1024px) {
+      padding: 3rem;
+    }
+
+    span.onsale {
+      left: auto;
+      right: -1em;
+    }
+
+    .product_title {
+      display: none;
+    }
+
+    div.images .flex-control-thumbs {
+      margin-left: -6px;
+      margin-right: -6px;
+
+      li {
+        padding-left: 6px;
+        padding-right: 6px;
+        margin-top: 10px;
+      }
+    }
+
+    .cart {
+      display: inline-block;
+    }
+
+    .summary {
+      .price {
+        font-size: 2rem;
+        font-weight: 100;
+
+      }
+    }
+
+    .woocommerce-tabs:not(#extra-1) {
+
+      margin-bottom: 2em;
+
+      ul.tabs {
+
+        li {
+          padding: 0;
+          padding-left: 2em;
+          padding-right: 2em;
+          background-color: transparent;
+          margin: 0px;
+        }
+      }
+
+      .woocommerce-Tabs-panel {
+        padding: 0;
+        padding-left: 2em;
+        padding-right: 2em;
+        margin-bottom: 1em;
+      }
+    }
+
+    #commentform #submit {
+      width: auto;
+    }
+
+    .upsells.products {
+      clear: both;
+    }
+
+    form {
+      &.cart .group_table {
+        .woocommerce-grouped-product-list-item__quantity .quantity {
+          input {
+            margin: 0;
+            height: 40px;
+          }
+        }
+
+        td {
+          vertical-align: middle;
+        }
+      }
+
+      button[type="submit"] {
+        background-color: var(--colibri-color-1);
+
+        &:hover {
+          background-color: var(--colibri-color-1--variant-4);
+        }
+      }
+    }
+  }
+
+  .products {
+    margin-bottom: 0;
+  }
+
+  .qty {
+    width: 113px !important;
+  }
+
+  form.variations_form {
+    width: 100%;
+
+    table.variations {
+      select {
+        width: min-content;
+        margin-bottom: 10px;
+      }
+
+      th {
+        vertical-align: middle !important;
+        background: none;
+
+        label {
+          padding-left: 0;
+          text-align: left;
+          display: inline-block;
+          margin-bottom: 10px;
+        }
+      }
+
+      td {
+        text-align: left;
+      }
+    }
+  }
+
+  @media (max-width: 576px) {
+    .woocommerce-notices-wrapper {
+      .button.wc-forward {
+        float: none;
+        width: 100%;
+      }
+    }
+    form {
+      &.cart {
+        button.single_add_to_cart_button:not(.extra-1) {
+          float: none;
+        }
+      }
+    }
+  }
+  @media screen and (max-width: 768px) {
+
+    .woocommerce-tabs {
+      border: 1px solid #cfc8d8;
+
+      ul.tabs {
+        padding: 0 !important;
+        li:not(#extra-1):not(#extra-2) {
+          display: block;
+          margin: 0;
+          border-radius: 0;
+          border: 0;
+          border-bottom: 1px solid #cfc8d8;
+          &:before,
+          &:after {
+            display: none;
+          }
+          &.active {
+            background: var(--colibri-color-1);
+            color: white;
+          }
+        }
+      }
+    }
+  }
+}
+

@@ -1,0 +1,72 @@
+@import 'variables';
+
+.sidebar-select-button.el-button {
+  $background-color: white;
+  $background-color-selected: $theme-controls-primary-color-background;
+  $background-color-hover: $theme-controls-primary-color;
+  $border-color: $theme-controls-border-color;
+  $border-color-different-state: $theme-controls-primary-color;
+  $text-color-selected: $theme-controls-text-color-with-background-color-bg;
+  $text-color-hover: $theme-controls-text-color-with-primary-color-bg;
+  $icon-color: #b0c1d8;
+  &,
+  &.is-disabled.use-opacity-disable {
+    padding-top: 8px;
+    padding-bottom: 8px;
+    color: $text-color;
+    fill: $icon-color;
+    background-color: $background-color;
+    font-size: 12px;
+    font-weight: 500;
+    border-color: $border-color;
+  }
+
+  &.is-selected {
+    &,
+    &.is-disabled.use-opacity-disable {
+      background-color: $background-color-selected;
+      border-color: $border-color-different-state;
+      color: $text-color-selected;
+      fill: $text-color-selected;
+      z-index: 1;
+    }
+  }
+
+  &:not(.is-disabled) {
+    &:not(.is-selected) {
+      &:focus,
+      &:active {
+        border-color: $border-color-different-state;
+      }
+    }
+
+    &:active {
+      box-shadow: $theme-controls-box-shadow-active;
+    }
+
+    &:hover,
+    &:active {
+      background-color: $background-color-hover;
+      color: $text-color-hover;
+      fill: $text-color-hover;
+      border-color: $border-color-different-state;
+    }
+  }
+  &.is-disabled {
+    &.use-opacity-disable {
+      opacity: $theme-controls-disabled-opacity;
+    }
+    &.use-gray-disable {
+      background-color: $background-color;
+      color: $theme-controls-disabled-color;
+      fill: $theme-controls-disabled-color;
+      border-color: $theme-controls-disabled-color;
+    }
+  }
+  span {
+    display: inline-flex;
+    align-items: center;
+    width: auto;
+    justify-content: center;
+  }
+}

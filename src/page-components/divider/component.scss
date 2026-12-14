@@ -1,0 +1,14 @@
+@include block(divider) {
+  line-height:0;
+
+  @include element(line) {
+      display: inline-block;
+      vertical-align: middle;
+      max-width: 100%;
+  }
+  @include element(icon) {
+    line-height:0;
+    display: inline-block;
+    vertical-align: middle;
+  }
+}

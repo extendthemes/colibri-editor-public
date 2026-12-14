@@ -1,0 +1,12 @@
+{
+	"hop-navigation": {
+		"components": {
+			"HopNavigation": "./Navigation.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": []
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"hop-simple-list": {
+		"components": {
+			"HopSimpleList": "./SimpleList.vue"
+		},
+		"panels": {
+			"content": "@/page-components/simple-list/ui/Content.vue",
+			"basicStyle": "@/page-components/text/ui/BasicStyle.vue",
+			"style": "@/components/sidebar/panels/AdvancedStylePanel.vue"
+		},
+		"includeIn": ["internal"]
+	}
+}

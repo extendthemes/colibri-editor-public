@@ -1,0 +1,16 @@
+.h-back-to-top{
+  &.h-back-to-top--stick-bottom {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    z-index: 998;
+  }
+  &--show-on-scroll {
+    opacity: 0;
+    transform: translateY(10px);
+    &--visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+	"hop-page-title": {
+		"components": {
+			"HopPageTitle": "./PageTitle.vue"
+		},
+		"panels": {
+			"content": "./ui/Content.vue",
+			"basicStyle": "./ui/BasicStyle.vue"
+		},
+		"includeIn": []
+	}
+}

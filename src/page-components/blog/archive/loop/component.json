@@ -1,0 +1,12 @@
+{
+	"hop-archive-loop": {
+		"components": {
+			"HopArchiveLoop": "@/page-components/blog/loop/Loop.vue"
+		},
+		"panels": {
+			"basicStyle": "@/page-components/blog/loop/ui/BasicStyle",
+			"content": "@/page-components/blog/loop/ui/Content.vue"
+		},
+		"includeIn": []
+	}
+}

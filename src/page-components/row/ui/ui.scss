@@ -1,0 +1,53 @@
+.h-component-menu-options--row {
+  padding-left: 10px;
+  padding-right: 10px;
+
+  background-color: transparent !important;
+  &.selected {
+    background-color: transparent !important;
+  }
+
+  .h-component-menu-option {
+    background-color: $layout-color;
+  }
+
+  &.h-component-menu-options--row-bottom {
+    > * {
+      border-top-left-radius: 0;
+      border-top-right-radius: 0;
+      border-bottom-left-radius: 10px;
+      border-bottom-right-radius: 10px;
+      border-bottom-width: $ui-menu-border-width;
+    }
+  }
+
+  > * {
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-left-radius: $ui-overlay-radius;
+    border-top-right-radius: $ui-overlay-radius;
+  }
+}
+
+.h-component-menu-options--row {
+  transition: opacity, border-radius $ui-overlay-transition linear;
+  > * {
+    transition: all $ui-overlay-transition linear;
+  }
+}
+
+.h-ui-hovered-other {
+  .h-component-menu-options--row {
+
+    > * {
+      border-bottom-width: $ui-menu-border-width;
+      border-radius: $ui-overlay-radius;
+    }
+
+    &.h-component-menu-options--row-bottom {
+      > * {
+        border-top-width: $ui-menu-border-width
+      }
+    }
+  }
+}

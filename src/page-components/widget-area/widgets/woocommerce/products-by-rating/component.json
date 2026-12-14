@@ -1,0 +1,13 @@
+{
+  "hop-widget-woo-products-by-rating": {
+    "components": {
+      "HopWidgetWooProductsByRating": "./ProductsByRating.vue"
+    },
+    "panels": {
+      "content": "./../../ui/ContentPanel.vue",
+      "basicStyle": "./../../ui/BasicStyleGeneral.vue",
+      "style": "./../../ui/StyleGeneral.vue"
+    },
+    "includeIn": []
+  }
+}

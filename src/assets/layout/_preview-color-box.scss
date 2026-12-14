@@ -1,0 +1,48 @@
+@import 'variables';
+
+.sidebar-popover-container,
+.sidebar-container {
+    .preview-color-box {
+        border-radius: 3px;
+        overflow: hidden;
+        position: relative;
+        vertical-align: top;
+        cursor: pointer;
+        width: 100%;
+        height: 32px;
+        border: solid 1px #dcdfe6;
+        padding: 1px;
+    }
+    .preview-color-box:hover {
+        border-color: #1989fa;
+    }
+
+    .preview-color-box.is-disabled:hover {
+        border: solid 1px #dcdfe6;
+    }
+
+    .check-icon {
+        line-height: 16px;
+        font-size: 16px;
+        z-index: 2;
+        position: relative;
+    }
+
+    .preview-color-box-layer {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        border-radius: 3px;
+        z-index: 1;
+    }
+
+    .preview-color-box-inner {
+        border-radius: 3px;
+        position: relative;
+        width: 100%;
+        height: 100%;
+    }
+
+}

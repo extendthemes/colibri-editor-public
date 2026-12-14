@@ -1,0 +1,17 @@
+{
+	"hop-mobile-menu": {
+		"components": {
+			"HopMobileMenu": "./children/mobile-menu/MobileMenu"
+		},
+		"panels": {
+			"content": "./children/mobile-menu/ui/Content"
+		},
+		"includeIn": []
+	},
+	"hop-offscreen-panel": {
+		"components": {
+			"HopOffscreenMenu": "./children/mobile-menu/children/offscreen-panel/OffscreenPanel"
+		},
+		"includeIn": []
+	}
+}
