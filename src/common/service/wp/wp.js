@@ -111,12 +111,19 @@ class Wp {
           data,
         })
         .done(function(response) {
-          if (response != -1) {
+          let html = response;
+          if (response && typeof response === 'object') {
+            if (!response.success || !response.data || typeof response.data.html !== 'string') {
+              return;
+            }
+            html = response.data.html;
+          }
+          if (html != -1) {
             if (cache) {
-              self.cachedCalls.shortcodes[encodedShortcode] = response;
+              self.cachedCalls.shortcodes[encodedShortcode] = html;
             }
             callback({
-              html: response,
+              html,
             });
           }
         });

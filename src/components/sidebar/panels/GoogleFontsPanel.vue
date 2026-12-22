@@ -10,11 +10,11 @@
 
           <sidebar-layout-control
             label-spacing="large">
-            <label slot="label">Serve Google Fonts locally</label>
+            <label slot="label">Load fonts from Google</label>
             <el-switch
               slot="labelRight0"
-              :value="!!getValue('googleFonts.serveLocally')"
-              @change="setValue('googleFonts.serveLocally', $event)"/>
+              :value="!!getValue('googleFonts.loadFromGoogle')"
+              @change="setValue('googleFonts.loadFromGoogle', $event)"/>
           </sidebar-layout-control>
 
           <sidebar-layout-control>
@@ -22,7 +22,7 @@
               slot="control"
               :title="null"
               class="background-video-note"
-              message="Off by default: visitors' browsers load the Google Fonts used in your site from Google's servers, which receive their IP addresses. When it is turned on, the fonts are downloaded to your server and served from there, so visitors' browsers do not contact Google."/>
+              message="Off by default: the Google Fonts used in your site are copied to your server and served from there, so visitors' browsers do not contact Google. When it is turned on, visitors' browsers load the fonts from Google's servers, which receive the visitors' IP addresses."/>
           </sidebar-layout-control>
 
         </el-collapse-item>

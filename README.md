@@ -6,7 +6,7 @@ WordPress.org, in the plugin folder `extend-builder/assets/static/`: the editor 
 bundles in `js/` and `css/`, and the files copied from `static-free/` (`svg-icons.js`,
 `web-fonts.js`, `fancybox/`...).
 
-This source corresponds to **Colibri Page Builder 1.0.421**. It is exported from our development
+This source corresponds to **Colibri Page Builder 1.0.425**. It is exported from our development
 repository for each release of the plugin, with only the files the build of the free plugin uses.
 The plugin's PHP code is not duplicated here: it ships human-readable in the plugin itself.
 
